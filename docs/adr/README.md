@@ -12,9 +12,9 @@ Android + iOS only is fixed by the owner (ADR-001); other decisions may be revis
 | ADR-002 | Suspension: WheelCollider vs custom raycast | Proposed |
 | ADR-003 | Touch input UX | Proposed |
 | ADR-004 | Asset budget and quality policy | Proposed |
-| ADR-005 | Rendering API and graphics settings per platform | Proposed |
+| ADR-005 | Rendering API and graphics settings per platform | Accepted (baseline) |
 | ADR-006 | Local persistence, save versioning and lifecycle | Proposed |
-| ADR-007 | Build, signing and release pipeline | Proposed |
+| ADR-007 | Build, signing and release pipeline | Accepted (baseline) |
 
 ## Template
 
