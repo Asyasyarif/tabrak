@@ -15,7 +15,7 @@ namespace RoadCombat.Presentation
         public float lookAhead = 2f;
         public float positionSharpness = 10f;
         public float collisionRadius = 0.4f;
-        public float minDistance = 1.5f;
+        public float minDistance = 0.6f;
         public LayerMask collisionMask = ~0;
         public float snapDistanceThreshold = 15f;
 

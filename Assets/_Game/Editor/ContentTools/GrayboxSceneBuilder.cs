@@ -74,6 +74,8 @@ namespace RoadCombat.Editor
             player.GetComponent<Renderer>().sharedMaterial = playerMat;
             var mover = player.AddComponent<GrayboxTargetMover>();
             mover.driver = driver;
+            mover.bodyRenderer = player.GetComponent<Renderer>();
+            mover.collisionRadius = 0.9f;
 
             var camGo = new GameObject("Main Camera");
             camGo.tag = "MainCamera";
@@ -87,6 +89,8 @@ namespace RoadCombat.Editor
             rig.target = player.transform;
             rig.distance = 9f;
             rig.height = 4f;
+            rig.collisionRadius = 0.4f;
+            rig.minDistance = 0.6f;
             rig.SnapToTarget();
 
             var canvasGo = new GameObject("TouchCanvas");

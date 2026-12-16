@@ -57,6 +57,7 @@ Recorded 2026-12-16 during M0.01; not re-verified unless noted.
 
 - M0.01–M0.03 done; M0.04 partial (iOS install/launch), M1.01 done, M1.02/M1.03 partial (iOS verified, manual multi-touch/clipping + Android device pending).
 - Active build scene: `Assets/Scenes/Dev/Graybox.unity` (only enabled scene in `EditorBuildSettings`); SampleScene retained but not built.
+- iPhone playtest feedback (2026-12-16): fire/special had no visible response and target drove through walls. Fixed: `GrayboxTargetMover` now sphere-cast blocks against arena geometry (`collisionRadius 0.9`), flashes target color on fire (red) / special (purple), and `DebugHud` got a dark readable panel; `CameraRig.minDistance` reduced to 0.6 to avoid pushing the camera through walls when close. Fire/Special counters confirmed working on device (`fire=2`, target red while held in `docs/QA/ios-m1.02-graybox.png`); actual shooting/abilities are M2 scope.
 - Next: M1.04 (WheelCollider vs raycast suspension spike, comparative capture + ADR-002) then M1.05; owner playtest on iPhone (3-touch, camera clipping) before combat milestone.
 - Toolchain research: `docs/research/toolchain-verification.md`, `docs/research/agent-plugin-setup.md`, `docs/research/ios-signing-audit.md` (UDID redacted).
 - ADR-001 accepted (mobile-only + Unity 6000.7.0f1 pins); ADR-005 (graphics APIs) and ADR-007 (build/release pipeline) added by M0.03; ADR-002/003/004/006 still Proposed.
