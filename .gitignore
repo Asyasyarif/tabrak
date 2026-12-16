@@ -1,0 +1,67 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Unity local user settings (patterns above cover UserSettings/; explicit extras)
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.stackdump
+crashlytics-build.properties
+
+# Build output (APK/AAB/IPA/xcarchive, Xcode projects)
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+Builds/iOS/
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+*.xcuserdatad/
+DerivedData/
+
+# IDE caches and generated project files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.suo
+*.tmp
+*.swp
+.DS_Store
+
+# Keystores and signing
+*.keystore
+*.jks
+keystore.properties
+*.p12
+*.pfx
+*.mobileprovision
+*.certSigningRequest
+*.cer
+
+# Secrets and local credentials
+.env
+.env.*
+secrets/
+*.secrets
+local.properties
+GoogleService-Info.plist
+google-services.json
+
+# Unity crash / import temp
+.utmp/
+*.unitypackage
