@@ -41,6 +41,8 @@ namespace RoadCombat.Vehicles
         public float engineForcePerWheel = 2400f;
         public float brakeForcePerWheel = 4500f;
         public float maxSteerAngle = 32f;
+        public float steerResponsePerSecond = 3.5f;
+        public float steerReturnPerSecond = 6f;
         public float lateralGrip = 1.4f;
         public float maxSpeedKmh = 100f;
         public float fixedTimestep = 1f / 30f;
@@ -59,9 +61,13 @@ namespace RoadCombat.Vehicles
         private Vector3 spawnPosition;
         private Quaternion spawnRotation;
         private float recoverCooldownRemaining;
+        private float currentSteer;
         private int groundedCount;
 
         public int RecoverCount { get; private set; }
+
+        /// <summary>Steer angle in degrees actually applied on the last FixedUpdate (0 when neutral).</summary>
+        public float CurrentSteerAngle { get; private set; }
 
         public string DebugText
         {
@@ -135,9 +141,21 @@ namespace RoadCombat.Vehicles
             float absForwardSpeed = Mathf.Abs(forwardSpeed);
             float maxSpeedMs = Mathf.Max(0f, maxSpeedKmh) / 3.6f;
 
+            // ponytail: make sure input wakes a sleeping body before forces are applied, so a vehicle
+            // that came to rest still picks up drive/reverse (and not only once touched).
+            if ((frame.Throttle != 0f || frame.Brake > 0f || Mathf.Abs(frame.Steer) > 0.001f) && body.IsSleeping())
+            {
+                body.WakeUp();
+            }
+
+            // Smooth steering ramp (owner playtest: hold-buttons snapped straight to full lock).
+            float steerRate = Mathf.Abs(frame.Steer) > 0.001f ? steerResponsePerSecond : steerReturnPerSecond;
+            currentSteer = Mathf.MoveTowards(currentSteer, frame.Steer, Mathf.Max(0.01f, steerRate) * dt);
+
             float steerAngle = maxSteerAngle
                 * SuspensionMath.SpeedSteerFactor(absForwardSpeed, maxSpeedMs)
-                * frame.Steer;
+                * currentSteer;
+            CurrentSteerAngle = steerAngle;
 
             // Driver input -> per-wheel longitudinal force (same brake/reverse rule as WheelColliderVehicle).
             float requestedDriveForce = 0f;
@@ -228,10 +246,18 @@ namespace RoadCombat.Vehicles
                 }
                 if (!IsFinite(driveForce)) driveForce = 0f;
 
+                float gripLimit = springForce * lateralGrip;
                 float lateralForce = SuspensionMath.ClampLateralForce(
                     -lateralVelocity * wheelMass / dt, springForce, lateralGrip);
-
-                float gripLimit = springForce * lateralGrip;
+                if (gripLimit > 0f)
+                {
+                    // Drive/brake owns its slice of the grip circle first and lateral grip takes the
+                    // remainder, so a large lateral demand can no longer scale drive/brake to zero
+                    // (it used to starve reverse and braking while sliding).
+                    float driveFraction = Mathf.Clamp01(Mathf.Abs(driveForce) / gripLimit);
+                    float lateralBudget = gripLimit * Mathf.Sqrt(Mathf.Max(0f, 1f - driveFraction * driveFraction));
+                    lateralForce = Mathf.Clamp(lateralForce, -lateralBudget, lateralBudget);
+                }
                 float tractionScale = SuspensionMath.CombinedTractionScale(driveForce, lateralForce, gripLimit);
 
                 Vector3 totalForce = driveDirection * (driveForce * tractionScale) + contactRight * (lateralForce * tractionScale);
@@ -276,6 +302,8 @@ namespace RoadCombat.Vehicles
             }
 
             transform.SetPositionAndRotation(spawnPosition, spawnRotation);
+            currentSteer = 0f;
+            CurrentSteerAngle = 0f;
 
             for (int i = 0; i < WheelCount; i++)
             {

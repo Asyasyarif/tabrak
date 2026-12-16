@@ -6,10 +6,11 @@ using UnityEngine.EventSystems;
 namespace RoadCombat.Presentation
 {
     /// <summary>
-    /// uGUI adapter: forwards raw pointer down/up/exit/cancel to the shared <see cref="TouchInputDriver"/>.
-    /// Tracks its own pointer ids so up/exit/cancel never double-release.
+    /// uGUI adapter: forwards raw pointer down/up to the shared <see cref="TouchInputDriver"/>.
+    /// A held button stays held while the finger drifts slightly off the rect (only pointer up
+    /// releases it), which is far more forgiving on a phone than exiting the button bounds.
     /// </summary>
-    public sealed class TouchControlButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler, IPointerExitHandler
+    public sealed class TouchControlButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
     {
         public TouchInputDriver driver;
         public TouchControl control;
@@ -26,8 +27,6 @@ namespace RoadCombat.Presentation
         }
 
         public void OnPointerUp(PointerEventData eventData) => ReleasePointer(eventData.pointerId);
-
-        public void OnPointerExit(PointerEventData eventData) => ReleasePointer(eventData.pointerId);
 
         private void ReleasePointer(int pointerId)
         {

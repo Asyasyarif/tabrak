@@ -25,6 +25,8 @@ namespace RoadCombat.Vehicles
         public float motorTorquePerWheel = 1200f;
         public float brakeTorque = 3500f;
         public float maxSteerAngle = 32f;
+        public float steerResponsePerSecond = 3.5f;
+        public float steerReturnPerSecond = 6f;
         public float maxSpeedKmh = 100f;
         public float fixedTimestep = 1f / 30f;
         public float recoverCooldownSeconds = 1f;
@@ -35,8 +37,12 @@ namespace RoadCombat.Vehicles
         private Vector3 spawnPosition;
         private Quaternion spawnRotation;
         private float recoverCooldownRemaining;
+        private float currentSteer;
 
         public int RecoverCount { get; private set; }
+
+        /// <summary>Steer angle in degrees actually applied on the last FixedUpdate (0 when neutral).</summary>
+        public float CurrentSteerAngle { get; private set; }
 
         public string DebugText
         {
@@ -100,13 +106,25 @@ namespace RoadCombat.Vehicles
                 return;
             }
 
+            // ponytail: WheelCollider motor torque may not wake a sleeping Rigidbody, so holding brake
+            // after coming to rest could stay frozen instead of reversing. One line, no cost when awake.
+            if ((frame.Throttle != 0f || frame.Brake > 0f || Mathf.Abs(frame.Steer) > 0.001f) && body.IsSleeping())
+            {
+                body.WakeUp();
+            }
+
             float forwardSpeed = Vector3.Dot(body.linearVelocity, transform.forward);
             float absForwardSpeed = Mathf.Abs(forwardSpeed);
             float maxSpeedMs = Mathf.Max(0f, maxSpeedKmh) / 3.6f;
 
+            // Smooth steering ramp (owner playtest: hold-buttons snapped straight to full lock).
+            float steerRate = Mathf.Abs(frame.Steer) > 0.001f ? steerResponsePerSecond : steerReturnPerSecond;
+            currentSteer = Mathf.MoveTowards(currentSteer, frame.Steer, Mathf.Max(0.01f, steerRate) * dt);
+
             float steerAngle = maxSteerAngle
                 * SuspensionMath.SpeedSteerFactor(absForwardSpeed, maxSpeedMs)
-                * frame.Steer;
+                * currentSteer;
+            CurrentSteerAngle = steerAngle;
 
             float motorTorque = 0f;
             float wheelBrakeTorque = 0f;
@@ -168,6 +186,8 @@ namespace RoadCombat.Vehicles
             }
 
             transform.SetPositionAndRotation(spawnPosition, spawnRotation);
+            currentSteer = 0f;
+            CurrentSteerAngle = 0f;
 
             if (wheels != null)
             {
