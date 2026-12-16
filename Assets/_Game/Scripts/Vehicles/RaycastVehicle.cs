@@ -43,11 +43,14 @@ namespace RoadCombat.Vehicles
         public float maxSteerAngle = 32f;
         public float steerResponsePerSecond = 3.5f;
         public float steerReturnPerSecond = 6f;
-        public float lateralGrip = 1.4f;
+        // ponytail: 0.6 instead of 1.4; COM sits ~1.27 m up on a 1.7 m track, so grip above
+        // ~0.67 g lifted the inside wheels and rolled the body once steering produced real yaw.
+        // 0.6 g keeps the inside wheels loaded while still cornering ~5.9 m/s^2.
+        public float lateralGrip = 0.65f;
         public float maxSpeedKmh = 100f;
         public float fixedTimestep = 1f / 30f;
         public float recoverCooldownSeconds = 1f;
-        public Vector3 centerOfMass = new Vector3(0f, 0.45f, 0f);
+        public Vector3 centerOfMass = new Vector3(0f, 0.25f, 0f);
 
         // Fixed-size buffers, allocated once; the physics loop never allocates.
         private readonly Vector3[] mountPoints = new Vector3[WheelCount];
@@ -153,7 +156,7 @@ namespace RoadCombat.Vehicles
             currentSteer = Mathf.MoveTowards(currentSteer, frame.Steer, Mathf.Max(0.01f, steerRate) * dt);
 
             float steerAngle = maxSteerAngle
-                * SuspensionMath.SpeedSteerFactor(absForwardSpeed, maxSpeedMs)
+                * SuspensionMath.SpeedSteerFactor(absForwardSpeed, maxSpeedMs, 0.45f)
                 * currentSteer;
             CurrentSteerAngle = steerAngle;
 
@@ -217,31 +220,34 @@ namespace RoadCombat.Vehicles
                 }
                 contactForward.Normalize();
 
-                Vector3 contactRight = Vector3.Cross(normal, contactForward);
-                if (contactRight.sqrMagnitude < MinAxisSqr)
-                {
-                    contactRight = Vector3.Cross(normal, transform.right);
-                    if (contactRight.sqrMagnitude < MinAxisSqr) contactRight = transform.right;
-                }
-                contactRight.Normalize();
-
-                float longitudinalVelocity = Vector3.Dot(pointVelocity, contactForward);
-                float lateralVelocity = Vector3.Dot(pointVelocity, contactRight);
-
-                // Steering rotates the drive direction of the front wheels.
-                Vector3 driveDirection = contactForward;
+                // Each wheel owns a contact basis. Front wheels rotate their basis by the steer
+                // angle around the contact normal, so velocity decomposition, drive and lateral
+                // grip all act in the steered wheel frame; front lateral grip then produces a real
+                // yaw moment instead of cancelling out against the body-aligned rear wheels.
+                Vector3 wheelForward = contactForward;
                 if (i < FrontWheelCount && Mathf.Abs(steerAngle) > 0.0001f)
                 {
-                    driveDirection = Quaternion.AngleAxis(steerAngle, normal) * contactForward;
-                    if (driveDirection.sqrMagnitude < MinAxisSqr) driveDirection = contactForward;
-                    driveDirection.Normalize();
+                    wheelForward = Quaternion.AngleAxis(steerAngle, normal) * contactForward;
+                    if (wheelForward.sqrMagnitude < MinAxisSqr) wheelForward = contactForward;
+                    wheelForward.Normalize();
                 }
+
+                Vector3 wheelRight = Vector3.Cross(normal, wheelForward);
+                if (wheelRight.sqrMagnitude < MinAxisSqr)
+                {
+                    wheelRight = Vector3.Cross(normal, transform.right);
+                    if (wheelRight.sqrMagnitude < MinAxisSqr) wheelRight = transform.right;
+                }
+                wheelRight.Normalize();
+
+                float longitudinalVelocity = Vector3.Dot(pointVelocity, wheelForward);
+                float lateralVelocity = Vector3.Dot(pointVelocity, wheelRight);
 
                 float driveForce = requestedDriveForce;
                 if (requestedBrakeForce > 0f)
                 {
-                    // Brake cancels longitudinal velocity within the step, capped by brake force.
-                    driveDirection = contactForward;
+                    // Brake cancels longitudinal velocity within the step along the wheel axis,
+                    // capped by brake force.
                     driveForce = Mathf.Clamp(-longitudinalVelocity * wheelMass / dt, -requestedBrakeForce, requestedBrakeForce);
                 }
                 if (!IsFinite(driveForce)) driveForce = 0f;
@@ -260,7 +266,7 @@ namespace RoadCombat.Vehicles
                 }
                 float tractionScale = SuspensionMath.CombinedTractionScale(driveForce, lateralForce, gripLimit);
 
-                Vector3 totalForce = driveDirection * (driveForce * tractionScale) + contactRight * (lateralForce * tractionScale);
+                Vector3 totalForce = wheelForward * (driveForce * tractionScale) + wheelRight * (lateralForce * tractionScale);
                 if (IsFinite(totalForce))
                 {
                     body.AddForceAtPosition(totalForce, hit.point, ForceMode.Force);

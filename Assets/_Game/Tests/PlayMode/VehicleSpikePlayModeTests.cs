@@ -29,6 +29,7 @@ namespace RoadCombat.Tests.PlayMode
         private const int DriveSteps = 60;   // ~2 s
         private const int RampSteps = 30;    // ~1 s
         private const int BrakeTransitionSteps = 90; // ~3 s
+        private const int StepsPerSecond = 30; // controller Awake sets fixedDeltaTime to 1/30 s
 
         private static readonly Vector3[] RaycastMounts =
         {
@@ -291,6 +292,57 @@ namespace RoadCombat.Tests.PlayMode
                 "RaycastVehicle: recover press must be counted");
             Assert.That(Vector3.Distance(rig.Body.position, spawnPosition), Is.LessThan(1f),
                 "RaycastVehicle: recover must return the vehicle to its spawn pose");
+        }
+
+        // --- 6. Steering while moving must actually turn the vehicle ---
+
+        [UnityTest]
+        public IEnumerator RaycastVehicle_WhenDrivingAndSteering_TurnsWhileMoving()
+        {
+            VehicleRig rig = CreateRaycastRig();
+            yield return TurnWhileMovingRoutine(rig, "RaycastVehicle", StepsPerSecond, 15f);
+        }
+
+        [UnityTest]
+        public IEnumerator WheelColliderVehicle_WhenDrivingAndSteering_TurnsWhileMoving()
+        {
+            VehicleRig rig = CreateWheelColliderRig();
+            yield return TurnWhileMovingRoutine(rig, "WheelColliderVehicle", StepsPerSecond, 15f);
+        }
+
+        [UnityTest]
+        public IEnumerator RaycastVehicle_WhenDrivingAtHigherSpeedAndSteering_Turns()
+        {
+            VehicleRig rig = CreateRaycastRig();
+            yield return TurnWhileMovingRoutine(rig, "RaycastVehicle", 2 * StepsPerSecond, 10f);
+        }
+
+        private static IEnumerator TurnWhileMovingRoutine(
+            VehicleRig rig, string label, int throttleSteps, float minYawDegrees)
+        {
+            yield return WaitFixedSteps(SettleSteps);
+            Vector3 startPosition = rig.Body.position;
+            Quaternion startForwardBasis = rig.Body.rotation;
+
+            rig.Driver.Frame = new VehicleInputFrame(0f, 1f, 0f, false, false, false);
+            yield return WaitFixedSteps(throttleSteps);
+
+            Quaternion steerStartRotation = rig.Body.rotation;
+
+            rig.Driver.Frame = new VehicleInputFrame(1f, 1f, 0f, false, false, false);
+            yield return WaitFixedSteps(DriveSteps); // ~2 s of throttle + full steer
+
+            float yawChange = Quaternion.Angle(steerStartRotation, rig.Body.rotation);
+            float forwardDistance = Vector3.Dot(
+                rig.Body.position - startPosition, startForwardBasis * Vector3.forward);
+            float upright = Vector3.Dot(rig.Body.transform.up, Vector3.up);
+
+            Assert.That(yawChange, Is.GreaterThan(minYawDegrees),
+                label + ": steering while moving must change yaw, got " + yawChange.ToString("0.0") + " deg");
+            Assert.That(forwardDistance, Is.GreaterThan(3f),
+                label + ": steering while moving must still advance forward > 3 m, got " + forwardDistance.ToString("0.0"));
+            Assert.That(upright, Is.GreaterThan(0.5f),
+                label + ": steering while moving must not roll the body over, up dot " + upright.ToString("0.00"));
         }
 
         // --- Rig builders ---

@@ -1,81 +1,102 @@
 <?xml version="1.0" encoding="utf-8"?>
-<test-run id="2" testcasecount="9" result="Passed" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 05:51:01Z" end-time="2026-12-16 05:51:29Z" duration="27.8747566">
-  <test-suite type="TestSuite" id="1018" name="RoadCombat" fullname="RoadCombat" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 05:51:01Z" end-time="2026-12-16 05:51:29Z" duration="27.874757" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+<test-run id="2" testcasecount="12" result="Passed" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 06:11:38Z" end-time="2026-12-16 06:12:19Z" duration="41.0441319">
+  <test-suite type="TestSuite" id="1021" name="RoadCombat" fullname="RoadCombat" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-16 06:11:38Z" end-time="2026-12-16 06:12:19Z" duration="41.044132" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
     <properties>
       <property name="platform" value="PlayMode" />
     </properties>
-    <test-suite type="Assembly" id="1029" name="RoadCombat.Tests.PlayMode.dll" fullname="/Volumes/External/Dev/tabrak/Library/ScriptAssemblies/RoadCombat.Tests.PlayMode.dll" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 05:51:01Z" end-time="2026-12-16 05:51:29Z" duration="27.871531" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1035" name="RoadCombat.Tests.PlayMode.dll" fullname="/Volumes/External/Dev/tabrak/Library/ScriptAssemblies/RoadCombat.Tests.PlayMode.dll" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-16 06:11:38Z" end-time="2026-12-16 06:12:19Z" duration="41.041038" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="19751" />
+        <property name="_PID" value="8979" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="PlayMode" />
         <property name="EditorOnly" value="False" />
       </properties>
-      <test-suite type="TestSuite" id="1030" name="RoadCombat" fullname="RoadCombat" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 05:51:01Z" end-time="2026-12-16 05:51:29Z" duration="27.871242" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1036" name="RoadCombat" fullname="RoadCombat" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-16 06:11:38Z" end-time="2026-12-16 06:12:19Z" duration="41.040644" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1031" name="Tests" fullname="RoadCombat.Tests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 05:51:01Z" end-time="2026-12-16 05:51:29Z" duration="27.870969" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1037" name="Tests" fullname="RoadCombat.Tests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-16 06:11:38Z" end-time="2026-12-16 06:12:19Z" duration="41.040405" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestSuite" id="1032" name="PlayMode" fullname="RoadCombat.Tests.PlayMode" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 05:51:01Z" end-time="2026-12-16 05:51:29Z" duration="27.870776" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestSuite" id="1038" name="PlayMode" fullname="RoadCombat.Tests.PlayMode" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-16 06:11:38Z" end-time="2026-12-16 06:12:19Z" duration="41.040163" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-suite type="TestFixture" id="1019" name="VehicleSpikePlayModeTests" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 05:51:01Z" end-time="2026-12-16 05:51:29Z" duration="27.870161" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1022" name="VehicleSpikePlayModeTests" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-16 06:11:38Z" end-time="2026-12-16 06:12:19Z" duration="41.039149" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1020" name="RaycastVehicle_WhenBrakeHeldFromRest_Reverses" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenBrakeHeldFromRest_Reverses" methodname="RaycastVehicle_WhenBrakeHeldFromRest_Reverses" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="28696469" result="Passed" start-time="2026-12-16 05:51:01Z" end-time="2026-12-16 05:51:04Z" duration="3.003916" asserts="0">
+              <test-case id="1023" name="RaycastVehicle_WhenBrakeHeldFromRest_Reverses" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenBrakeHeldFromRest_Reverses" methodname="RaycastVehicle_WhenBrakeHeldFromRest_Reverses" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1091281371" result="Passed" start-time="2026-12-16 06:11:38Z" end-time="2026-12-16 06:11:41Z" duration="3.005292" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1026" name="RaycastVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" methodname="RaycastVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="904632271" result="Passed" start-time="2026-12-16 05:51:04Z" end-time="2026-12-16 05:51:08Z" duration="3.894078" asserts="0">
+              <test-case id="1029" name="RaycastVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" methodname="RaycastVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1397335049" result="Passed" start-time="2026-12-16 06:11:41Z" end-time="2026-12-16 06:11:45Z" duration="4.094124" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1028" name="RaycastVehicle_WhenRecoverPressed_ResetsToSpawn" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenRecoverPressed_ResetsToSpawn" methodname="RaycastVehicle_WhenRecoverPressed_ResetsToSpawn" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="416592198" result="Passed" start-time="2026-12-16 05:51:08Z" end-time="2026-12-16 05:51:10Z" duration="2.566795" asserts="0">
+              <test-case id="1032" name="RaycastVehicle_WhenDrivingAndSteering_TurnsWhileMoving" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenDrivingAndSteering_TurnsWhileMoving" methodname="RaycastVehicle_WhenDrivingAndSteering_TurnsWhileMoving" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="88865759" result="Passed" start-time="2026-12-16 06:11:45Z" end-time="2026-12-16 06:11:49Z" duration="4.000412" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1024" name="RaycastVehicle_WhenSteerHeld_SteersGradually" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenSteerHeld_SteersGradually" methodname="RaycastVehicle_WhenSteerHeld_SteersGradually" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="2032510229" result="Passed" start-time="2026-12-16 05:51:10Z" end-time="2026-12-16 05:51:13Z" duration="2.666313" asserts="0">
+              <test-case id="1034" name="RaycastVehicle_WhenDrivingAtHigherSpeedAndSteering_Turns" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenDrivingAtHigherSpeedAndSteering_Turns" methodname="RaycastVehicle_WhenDrivingAtHigherSpeedAndSteering_Turns" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1236463106" result="Passed" start-time="2026-12-16 06:11:49Z" end-time="2026-12-16 06:11:54Z" duration="4.999641" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1022" name="RaycastVehicle_WhenThrottleHeld_MovesForward" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenThrottleHeld_MovesForward" methodname="RaycastVehicle_WhenThrottleHeld_MovesForward" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="836945596" result="Passed" start-time="2026-12-16 05:51:13Z" end-time="2026-12-16 05:51:16Z" duration="2.999938" asserts="0">
+              <test-case id="1031" name="RaycastVehicle_WhenRecoverPressed_ResetsToSpawn" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenRecoverPressed_ResetsToSpawn" methodname="RaycastVehicle_WhenRecoverPressed_ResetsToSpawn" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1755297346" result="Passed" start-time="2026-12-16 06:11:54Z" end-time="2026-12-16 06:11:56Z" duration="2.566628" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1021" name="WheelColliderVehicle_WhenBrakeHeldFromRest_Reverses" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenBrakeHeldFromRest_Reverses" methodname="WheelColliderVehicle_WhenBrakeHeldFromRest_Reverses" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1015067591" result="Passed" start-time="2026-12-16 05:51:16Z" end-time="2026-12-16 05:51:19Z" duration="2.999923" asserts="0">
+              <test-case id="1027" name="RaycastVehicle_WhenSteerHeld_SteersGradually" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenSteerHeld_SteersGradually" methodname="RaycastVehicle_WhenSteerHeld_SteersGradually" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="948923610" result="Passed" start-time="2026-12-16 06:11:56Z" end-time="2026-12-16 06:11:59Z" duration="2.665696" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1027" name="WheelColliderVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" methodname="WheelColliderVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="570265272" result="Passed" start-time="2026-12-16 05:51:19Z" end-time="2026-12-16 05:51:23Z" duration="4.066498" asserts="0">
+              <test-case id="1025" name="RaycastVehicle_WhenThrottleHeld_MovesForward" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.RaycastVehicle_WhenThrottleHeld_MovesForward" methodname="RaycastVehicle_WhenThrottleHeld_MovesForward" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="235820928" result="Passed" start-time="2026-12-16 06:11:59Z" end-time="2026-12-16 06:12:02Z" duration="2.999884" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1025" name="WheelColliderVehicle_WhenSteerHeld_SteersGradually" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenSteerHeld_SteersGradually" methodname="WheelColliderVehicle_WhenSteerHeld_SteersGradually" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="651713955" result="Passed" start-time="2026-12-16 05:51:23Z" end-time="2026-12-16 05:51:26Z" duration="2.666624" asserts="0">
+              <test-case id="1024" name="WheelColliderVehicle_WhenBrakeHeldFromRest_Reverses" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenBrakeHeldFromRest_Reverses" methodname="WheelColliderVehicle_WhenBrakeHeldFromRest_Reverses" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1280464689" result="Passed" start-time="2026-12-16 06:12:02Z" end-time="2026-12-16 06:12:05Z" duration="2.999935" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1023" name="WheelColliderVehicle_WhenThrottleHeld_MovesForward" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenThrottleHeld_MovesForward" methodname="WheelColliderVehicle_WhenThrottleHeld_MovesForward" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1283754140" result="Passed" start-time="2026-12-16 05:51:26Z" end-time="2026-12-16 05:51:29Z" duration="2.999942" asserts="0">
+              <test-case id="1030" name="WheelColliderVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" methodname="WheelColliderVehicle_WhenBrakeHeldWhileMovingForward_DeceleratesThenReverses" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1955855756" result="Passed" start-time="2026-12-16 06:12:05Z" end-time="2026-12-16 06:12:09Z" duration="4.033291" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="WheelColliderVehicle_WhenDrivingAndSteering_TurnsWhileMoving" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenDrivingAndSteering_TurnsWhileMoving" methodname="WheelColliderVehicle_WhenDrivingAndSteering_TurnsWhileMoving" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="4057960" result="Passed" start-time="2026-12-16 06:12:09Z" end-time="2026-12-16 06:12:13Z" duration="3.999936" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="WheelColliderVehicle_WhenSteerHeld_SteersGradually" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenSteerHeld_SteersGradually" methodname="WheelColliderVehicle_WhenSteerHeld_SteersGradually" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="1668593498" result="Passed" start-time="2026-12-16 06:12:13Z" end-time="2026-12-16 06:12:16Z" duration="2.666654" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1026" name="WheelColliderVehicle_WhenThrottleHeld_MovesForward" fullname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests.WheelColliderVehicle_WhenThrottleHeld_MovesForward" methodname="WheelColliderVehicle_WhenThrottleHeld_MovesForward" classname="RoadCombat.Tests.PlayMode.VehicleSpikePlayModeTests" runstate="Runnable" seed="585763462" result="Passed" start-time="2026-12-16 06:12:16Z" end-time="2026-12-16 06:12:19Z" duration="2.999820" asserts="0">
                 <properties>
                   <property name="_JOINTYPE" value="UnityCombinatorial" />
                   <property name="retryIteration" value="0" />

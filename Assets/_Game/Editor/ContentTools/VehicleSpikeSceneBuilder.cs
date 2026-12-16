@@ -160,7 +160,7 @@ namespace RoadCombat.Editor
                     };
                     wheel.sidewaysFriction = new WheelFrictionCurve
                     {
-                        extremumSlip = 0.2f, extremumValue = 1f, asymptoteSlip = 0.5f, asymptoteValue = 0.75f, stiffness = 1.5f,
+                        extremumSlip = 0.2f, extremumValue = 1f, asymptoteSlip = 0.5f, asymptoteValue = 0.75f, stiffness = 1.15f,
                     };
                     wheels[i] = wheel;
 

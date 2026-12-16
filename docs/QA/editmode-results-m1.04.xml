@@ -1,126 +1,126 @@
 <?xml version="1.0" encoding="utf-8"?>
-<test-run id="2" testcasecount="97" result="Passed" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.0309205">
-  <test-suite type="TestSuite" id="1000" name="RoadCombat" fullname="RoadCombat" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.030921" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
+<test-run id="2" testcasecount="97" result="Passed" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:30Z" duration="0.0362517">
+  <test-suite type="TestSuite" id="1000" name="RoadCombat" fullname="RoadCombat" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:30Z" duration="0.036252" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
     <properties>
       <property name="platform" value="EditMode" />
     </properties>
-    <test-suite type="Assembly" id="1112" name="RoadCombat.Tests.EditMode.dll" fullname="/Volumes/External/Dev/tabrak/Library/ScriptAssemblies/RoadCombat.Tests.EditMode.dll" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.028012" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1112" name="RoadCombat.Tests.EditMode.dll" fullname="/Volumes/External/Dev/tabrak/Library/ScriptAssemblies/RoadCombat.Tests.EditMode.dll" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:30Z" duration="0.031907" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="18194" />
+        <property name="_PID" value="8401" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="EditMode" />
         <property name="EditorOnly" value="True" />
       </properties>
-      <test-suite type="TestSuite" id="1113" name="RoadCombat" fullname="RoadCombat" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.027766" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1113" name="RoadCombat" fullname="RoadCombat" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:30Z" duration="0.031458" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1114" name="Tests" fullname="RoadCombat.Tests" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.027693" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1114" name="Tests" fullname="RoadCombat.Tests" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:30Z" duration="0.031229" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestSuite" id="1115" name="EditMode" fullname="RoadCombat.Tests.EditMode" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.027523" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestSuite" id="1115" name="EditMode" fullname="RoadCombat.Tests.EditMode" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:30Z" duration="0.030965" total="97" passed="97" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-suite type="TestFixture" id="1001" name="CameraRigMathTests" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.012169" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1001" name="CameraRigMathTests" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.014847" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1005" name="ComputeDesiredPosition_WhenDistanceIsZero_SitsDirectlyAbovePivot" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenDistanceIsZero_SitsDirectlyAbovePivot" methodname="ComputeDesiredPosition_WhenDistanceIsZero_SitsDirectlyAbovePivot" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1949239843" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.004778" asserts="0">
+              <test-case id="1005" name="ComputeDesiredPosition_WhenDistanceIsZero_SitsDirectlyAbovePivot" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenDistanceIsZero_SitsDirectlyAbovePivot" methodname="ComputeDesiredPosition_WhenDistanceIsZero_SitsDirectlyAbovePivot" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="158767669" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.005611" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1006" name="ComputeDesiredPosition_WhenYawChanges_KeepsHeightAndHorizontalDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenYawChanges_KeepsHeightAndHorizontalDistance" methodname="ComputeDesiredPosition_WhenYawChanges_KeepsHeightAndHorizontalDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1657147653" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.001596" asserts="0">
+              <test-case id="1006" name="ComputeDesiredPosition_WhenYawChanges_KeepsHeightAndHorizontalDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenYawChanges_KeepsHeightAndHorizontalDistance" methodname="ComputeDesiredPosition_WhenYawChanges_KeepsHeightAndHorizontalDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1120400088" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.001728" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1004" name="ComputeDesiredPosition_WhenYawIs180_PlacesCameraOnPositiveZ" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenYawIs180_PlacesCameraOnPositiveZ" methodname="ComputeDesiredPosition_WhenYawIs180_PlacesCameraOnPositiveZ" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1137641004" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000057" asserts="0">
+              <test-case id="1004" name="ComputeDesiredPosition_WhenYawIs180_PlacesCameraOnPositiveZ" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenYawIs180_PlacesCameraOnPositiveZ" methodname="ComputeDesiredPosition_WhenYawIs180_PlacesCameraOnPositiveZ" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="983626581" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.000070" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1003" name="ComputeDesiredPosition_WhenYawIs90_PlacesCameraOnNegativeX" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenYawIs90_PlacesCameraOnNegativeX" methodname="ComputeDesiredPosition_WhenYawIs90_PlacesCameraOnNegativeX" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1822227977" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000041" asserts="0">
+              <test-case id="1003" name="ComputeDesiredPosition_WhenYawIs90_PlacesCameraOnNegativeX" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenYawIs90_PlacesCameraOnNegativeX" methodname="ComputeDesiredPosition_WhenYawIs90_PlacesCameraOnNegativeX" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="901696290" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.000049" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1002" name="ComputeDesiredPosition_WhenYawIsZero_PlacesCameraBehindOnNegativeZ" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenYawIsZero_PlacesCameraBehindOnNegativeZ" methodname="ComputeDesiredPosition_WhenYawIsZero_PlacesCameraBehindOnNegativeZ" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1385662013" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000042" asserts="0">
+              <test-case id="1002" name="ComputeDesiredPosition_WhenYawIsZero_PlacesCameraBehindOnNegativeZ" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ComputeDesiredPosition_WhenYawIsZero_PlacesCameraBehindOnNegativeZ" methodname="ComputeDesiredPosition_WhenYawIsZero_PlacesCameraBehindOnNegativeZ" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="268457286" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.000050" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1008" name="ResolveCollisionDistance_WhenHitIsBeyondDesired_ReturnsDesiredDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenHitIsBeyondDesired_ReturnsDesiredDistance" methodname="ResolveCollisionDistance_WhenHitIsBeyondDesired_ReturnsDesiredDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1602882389" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000083" asserts="0">
+              <test-case id="1008" name="ResolveCollisionDistance_WhenHitIsBeyondDesired_ReturnsDesiredDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenHitIsBeyondDesired_ReturnsDesiredDistance" methodname="ResolveCollisionDistance_WhenHitIsBeyondDesired_ReturnsDesiredDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="721708760" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.000096" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1011" name="ResolveCollisionDistance_WhenMinDistanceExceedsDesired_ReturnsDesiredDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenMinDistanceExceedsDesired_ReturnsDesiredDistance" methodname="ResolveCollisionDistance_WhenMinDistanceExceedsDesired_ReturnsDesiredDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1668219314" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000034" asserts="0">
+              <test-case id="1011" name="ResolveCollisionDistance_WhenMinDistanceExceedsDesired_ReturnsDesiredDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenMinDistanceExceedsDesired_ReturnsDesiredDistance" methodname="ResolveCollisionDistance_WhenMinDistanceExceedsDesired_ReturnsDesiredDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="836285006" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.000042" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1007" name="ResolveCollisionDistance_WhenNothingIsHit_ReturnsDesiredDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenNothingIsHit_ReturnsDesiredDistance" methodname="ResolveCollisionDistance_WhenNothingIsHit_ReturnsDesiredDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="109997253" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000032" asserts="0">
+              <test-case id="1007" name="ResolveCollisionDistance_WhenNothingIsHit_ReturnsDesiredDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenNothingIsHit_ReturnsDesiredDistance" methodname="ResolveCollisionDistance_WhenNothingIsHit_ReturnsDesiredDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1850522106" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.000047" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1010" name="ResolveCollisionDistance_WhenWallIsAtPivot_ClampsToMinDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenWallIsAtPivot_ClampsToMinDistance" methodname="ResolveCollisionDistance_WhenWallIsAtPivot_ClampsToMinDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="465713050" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000030" asserts="0">
+              <test-case id="1010" name="ResolveCollisionDistance_WhenWallIsAtPivot_ClampsToMinDistance" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenWallIsAtPivot_ClampsToMinDistance" methodname="ResolveCollisionDistance_WhenWallIsAtPivot_ClampsToMinDistance" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="967263485" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.000044" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1009" name="ResolveCollisionDistance_WhenWallIsCloser_PullsInByCollisionRadius" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenWallIsCloser_PullsInByCollisionRadius" methodname="ResolveCollisionDistance_WhenWallIsCloser_PullsInByCollisionRadius" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1721335799" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000031" asserts="0">
+              <test-case id="1009" name="ResolveCollisionDistance_WhenWallIsCloser_PullsInByCollisionRadius" fullname="RoadCombat.Tests.EditMode.CameraRigMathTests.ResolveCollisionDistance_WhenWallIsCloser_PullsInByCollisionRadius" methodname="ResolveCollisionDistance_WhenWallIsCloser_PullsInByCollisionRadius" classname="RoadCombat.Tests.EditMode.CameraRigMathTests" runstate="Runnable" seed="1642576344" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:29Z" duration="0.000037" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-suite type="TestFixture" id="1012" name="EntityIdTests" fullname="RoadCombat.Tests.EditMode.EntityIdTests" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.002249" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1012" name="EntityIdTests" fullname="RoadCombat.Tests.EditMode.EntityIdTests" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-16 06:11:29Z" end-time="2026-12-16 06:11:30Z" duration="0.002323" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1013" name="EntityId_WhenCreatedWithPositiveValue_IsValid" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenCreatedWithPositiveValue_IsValid" methodname="EntityId_WhenCreatedWithPositiveValue_IsValid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="787202377" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000337" asserts="0">
+              <test-case id="1013" name="EntityId_WhenCreatedWithPositiveValue_IsValid" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenCreatedWithPositiveValue_IsValid" methodname="EntityId_WhenCreatedWithPositiveValue_IsValid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="613728890" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000470" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1019" name="EntityId_WhenDifferentValue_AreNotEqual" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenDifferentValue_AreNotEqual" methodname="EntityId_WhenDifferentValue_AreNotEqual" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="611762635" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000138" asserts="0">
+              <test-case id="1019" name="EntityId_WhenDifferentValue_AreNotEqual" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenDifferentValue_AreNotEqual" methodname="EntityId_WhenDifferentValue_AreNotEqual" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="469521216" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000171" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1017" name="EntityId_WhenNoneOrDefault_IsInvalid" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenNoneOrDefault_IsInvalid" methodname="EntityId_WhenNoneOrDefault_IsInvalid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="1967087090" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000061" asserts="0">
+              <test-case id="1017" name="EntityId_WhenNoneOrDefault_IsInvalid" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenNoneOrDefault_IsInvalid" methodname="EntityId_WhenNoneOrDefault_IsInvalid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="388971191" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000072" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1018" name="EntityId_WhenSameValue_AreEqual" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenSameValue_AreEqual" methodname="EntityId_WhenSameValue_AreEqual" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="35541712" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000087" asserts="0">
+              <test-case id="1018" name="EntityId_WhenSameValue_AreEqual" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenSameValue_AreEqual" methodname="EntityId_WhenSameValue_AreEqual" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="797418920" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000101" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1020" name="EntityId_WhenToString_ReturnsValueText" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenToString_ReturnsValueText" methodname="EntityId_WhenToString_ReturnsValueText" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="357773768" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000162" asserts="0">
+              <test-case id="1020" name="EntityId_WhenToString_ReturnsValueText" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenToString_ReturnsValueText" methodname="EntityId_WhenToString_ReturnsValueText" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="1733223373" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000193" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-suite type="ParameterizedMethod" id="1016" name="EntityId_WhenValueIsNotPositive_IsInvalid" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenValueIsNotPositive_IsInvalid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000299" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <test-suite type="ParameterizedMethod" id="1016" name="EntityId_WhenValueIsNotPositive_IsInvalid" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenValueIsNotPositive_IsInvalid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000330" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
                 <properties />
-                <test-case id="1014" name="EntityId_WhenValueIsNotPositive_IsInvalid(0)" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenValueIsNotPositive_IsInvalid(0)" methodname="EntityId_WhenValueIsNotPositive_IsInvalid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="646948151" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000068" asserts="0">
+                <test-case id="1014" name="EntityId_WhenValueIsNotPositive_IsInvalid(0)" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenValueIsNotPositive_IsInvalid(0)" methodname="EntityId_WhenValueIsNotPositive_IsInvalid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="1826691373" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000073" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
-                <test-case id="1015" name="EntityId_WhenValueIsNotPositive_IsInvalid(-3)" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenValueIsNotPositive_IsInvalid(-3)" methodname="EntityId_WhenValueIsNotPositive_IsInvalid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="1729441831" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000014" asserts="0">
+                <test-case id="1015" name="EntityId_WhenValueIsNotPositive_IsInvalid(-3)" fullname="RoadCombat.Tests.EditMode.EntityIdTests.EntityId_WhenValueIsNotPositive_IsInvalid(-3)" methodname="EntityId_WhenValueIsNotPositive_IsInvalid" classname="RoadCombat.Tests.EditMode.EntityIdTests" runstate="Runnable" seed="423380640" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000019" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
@@ -128,140 +128,140 @@
                 </test-case>
               </test-suite>
             </test-suite>
-            <test-suite type="TestFixture" id="1021" name="GameEventTests" fullname="RoadCombat.Tests.EditMode.GameEventTests" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.001585" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1021" name="GameEventTests" fullname="RoadCombat.Tests.EditMode.GameEventTests" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.001813" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1023" name="GameEvent_WhenAllFieldsMatch_AreEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenAllFieldsMatch_AreEqual" methodname="GameEvent_WhenAllFieldsMatch_AreEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="1295298915" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000302" asserts="0">
+              <test-case id="1023" name="GameEvent_WhenAllFieldsMatch_AreEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenAllFieldsMatch_AreEqual" methodname="GameEvent_WhenAllFieldsMatch_AreEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="1853774705" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000336" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1022" name="GameEvent_WhenConstructed_ExposesFields" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenConstructed_ExposesFields" methodname="GameEvent_WhenConstructed_ExposesFields" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="448416455" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000604" asserts="0">
+              <test-case id="1022" name="GameEvent_WhenConstructed_ExposesFields" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenConstructed_ExposesFields" methodname="GameEvent_WhenConstructed_ExposesFields" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="440958543" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000702" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1025" name="GameEvent_WhenSourceDiffers_AreNotEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenSourceDiffers_AreNotEqual" methodname="GameEvent_WhenSourceDiffers_AreNotEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="1227592843" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000050" asserts="0">
+              <test-case id="1025" name="GameEvent_WhenSourceDiffers_AreNotEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenSourceDiffers_AreNotEqual" methodname="GameEvent_WhenSourceDiffers_AreNotEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="994113077" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000053" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1026" name="GameEvent_WhenTargetDiffers_AreNotEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenTargetDiffers_AreNotEqual" methodname="GameEvent_WhenTargetDiffers_AreNotEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="1433036104" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000050" asserts="0">
+              <test-case id="1026" name="GameEvent_WhenTargetDiffers_AreNotEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenTargetDiffers_AreNotEqual" methodname="GameEvent_WhenTargetDiffers_AreNotEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="1857923666" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000049" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1024" name="GameEvent_WhenTypeDiffers_AreNotEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenTypeDiffers_AreNotEqual" methodname="GameEvent_WhenTypeDiffers_AreNotEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="1011760212" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000055" asserts="0">
+              <test-case id="1024" name="GameEvent_WhenTypeDiffers_AreNotEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenTypeDiffers_AreNotEqual" methodname="GameEvent_WhenTypeDiffers_AreNotEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="922953160" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000083" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1027" name="GameEvent_WhenValueDiffers_AreNotEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenValueDiffers_AreNotEqual" methodname="GameEvent_WhenValueDiffers_AreNotEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="1155784267" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000047" asserts="0">
+              <test-case id="1027" name="GameEvent_WhenValueDiffers_AreNotEqual" fullname="RoadCombat.Tests.EditMode.GameEventTests.GameEvent_WhenValueDiffers_AreNotEqual" methodname="GameEvent_WhenValueDiffers_AreNotEqual" classname="RoadCombat.Tests.EditMode.GameEventTests" runstate="Runnable" seed="1167694309" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000047" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-suite type="TestFixture" id="1028" name="InputLatchTests" fullname="RoadCombat.Tests.EditMode.InputLatchTests" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000993" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1028" name="InputLatchTests" fullname="RoadCombat.Tests.EditMode.InputLatchTests" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.001028" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1033" name="InputLatch_WhenCleared_ConsumeReportsNoEdge" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenCleared_ConsumeReportsNoEdge" methodname="InputLatch_WhenCleared_ConsumeReportsNoEdge" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="1700519806" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000163" asserts="0">
+              <test-case id="1033" name="InputLatch_WhenCleared_ConsumeReportsNoEdge" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenCleared_ConsumeReportsNoEdge" methodname="InputLatch_WhenCleared_ConsumeReportsNoEdge" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="1347942450" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000149" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1031" name="InputLatch_WhenConsumed_EdgeIsNotReportedAgain" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenConsumed_EdgeIsNotReportedAgain" methodname="InputLatch_WhenConsumed_EdgeIsNotReportedAgain" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="270230883" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000062" asserts="0">
+              <test-case id="1031" name="InputLatch_WhenConsumed_EdgeIsNotReportedAgain" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenConsumed_EdgeIsNotReportedAgain" methodname="InputLatch_WhenConsumed_EdgeIsNotReportedAgain" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="605128623" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000055" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1034" name="InputLatch_WhenConsuming_PassesAxesAndFireThrough" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenConsuming_PassesAxesAndFireThrough" methodname="InputLatch_WhenConsuming_PassesAxesAndFireThrough" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="1826430840" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000088" asserts="0">
+              <test-case id="1034" name="InputLatch_WhenConsuming_PassesAxesAndFireThrough" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenConsuming_PassesAxesAndFireThrough" methodname="InputLatch_WhenConsuming_PassesAxesAndFireThrough" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="879366024" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000098" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1030" name="InputLatch_WhenRecoverLatched_ConsumeReportsRecoverPressed" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenRecoverLatched_ConsumeReportsRecoverPressed" methodname="InputLatch_WhenRecoverLatched_ConsumeReportsRecoverPressed" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="1997766135" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000046" asserts="0">
+              <test-case id="1030" name="InputLatch_WhenRecoverLatched_ConsumeReportsRecoverPressed" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenRecoverLatched_ConsumeReportsRecoverPressed" methodname="InputLatch_WhenRecoverLatched_ConsumeReportsRecoverPressed" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="1371258032" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000047" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1032" name="InputLatch_WhenSameEdgeLatchedTwiceBeforeConsume_EdgeReportedOnce" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenSameEdgeLatchedTwiceBeforeConsume_EdgeReportedOnce" methodname="InputLatch_WhenSameEdgeLatchedTwiceBeforeConsume_EdgeReportedOnce" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="29406551" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000066" asserts="0">
+              <test-case id="1032" name="InputLatch_WhenSameEdgeLatchedTwiceBeforeConsume_EdgeReportedOnce" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenSameEdgeLatchedTwiceBeforeConsume_EdgeReportedOnce" methodname="InputLatch_WhenSameEdgeLatchedTwiceBeforeConsume_EdgeReportedOnce" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="254138908" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000074" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1029" name="InputLatch_WhenSpecialLatched_ConsumeReportsSpecialPressed" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenSpecialLatched_ConsumeReportsSpecialPressed" methodname="InputLatch_WhenSpecialLatched_ConsumeReportsSpecialPressed" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="980028827" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000049" asserts="0">
+              <test-case id="1029" name="InputLatch_WhenSpecialLatched_ConsumeReportsSpecialPressed" fullname="RoadCombat.Tests.EditMode.InputLatchTests.InputLatch_WhenSpecialLatched_ConsumeReportsSpecialPressed" methodname="InputLatch_WhenSpecialLatched_ConsumeReportsSpecialPressed" classname="RoadCombat.Tests.EditMode.InputLatchTests" runstate="Runnable" seed="1708170386" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000047" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-suite type="TestFixture" id="1035" name="TickContextTests" fullname="RoadCombat.Tests.EditMode.TickContextTests" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.001989" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1035" name="TickContextTests" fullname="RoadCombat.Tests.EditMode.TickContextTests" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.001720" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1036" name="TickContext_WhenConstructed_ExposesTickAndDeltaTime" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenConstructed_ExposesTickAndDeltaTime" methodname="TickContext_WhenConstructed_ExposesTickAndDeltaTime" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="465111916" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000096" asserts="0">
+              <test-case id="1036" name="TickContext_WhenConstructed_ExposesTickAndDeltaTime" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenConstructed_ExposesTickAndDeltaTime" methodname="TickContext_WhenConstructed_ExposesTickAndDeltaTime" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="606295067" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000098" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-suite type="ParameterizedMethod" id="1044" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000853" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <test-suite type="ParameterizedMethod" id="1044" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000799" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
                 <properties />
-                <test-case id="1040" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(-0.001f)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(-0.001f)" methodname="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="636335625" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000430" asserts="0">
+                <test-case id="1040" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(-0.001f)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(-0.001f)" methodname="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="96991383" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000452" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
-                <test-case id="1041" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.NaN)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.NaN)" methodname="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="223762857" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000025" asserts="0">
+                <test-case id="1041" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.NaN)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.NaN)" methodname="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="464965938" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000025" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
-                <test-case id="1042" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.PositiveInfinity)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.PositiveInfinity)" methodname="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="2073469505" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000022" asserts="0">
+                <test-case id="1042" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.PositiveInfinity)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.PositiveInfinity)" methodname="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="1446907361" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000023" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
-                <test-case id="1043" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.NegativeInfinity)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.NegativeInfinity)" methodname="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="2141573720" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000019" asserts="0">
+                <test-case id="1043" name="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.NegativeInfinity)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws(float.NegativeInfinity)" methodname="TickContext_WhenDeltaTimeIsNegativeOrNotFinite_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="398120017" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000021" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
               </test-suite>
-              <test-case id="1045" name="TickContext_WhenNext_AdvancesTickAndUsesGivenDeltaTime" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenNext_AdvancesTickAndUsesGivenDeltaTime" methodname="TickContext_WhenNext_AdvancesTickAndUsesGivenDeltaTime" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="1091497115" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000078" asserts="0">
+              <test-case id="1045" name="TickContext_WhenNext_AdvancesTickAndUsesGivenDeltaTime" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenNext_AdvancesTickAndUsesGivenDeltaTime" methodname="TickContext_WhenNext_AdvancesTickAndUsesGivenDeltaTime" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="852977656" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000074" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1046" name="TickContext_WhenNextReceivesInvalidDeltaTime_Throws" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenNextReceivesInvalidDeltaTime_Throws" methodname="TickContext_WhenNextReceivesInvalidDeltaTime_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="100795104" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000066" asserts="0">
+              <test-case id="1046" name="TickContext_WhenNextReceivesInvalidDeltaTime_Throws" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenNextReceivesInvalidDeltaTime_Throws" methodname="TickContext_WhenNextReceivesInvalidDeltaTime_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="1851660081" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000066" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-suite type="ParameterizedMethod" id="1039" name="TickContext_WhenTickIsNegative_Throws" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenTickIsNegative_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000352" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <test-suite type="ParameterizedMethod" id="1039" name="TickContext_WhenTickIsNegative_Throws" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenTickIsNegative_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000226" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
                 <properties />
-                <test-case id="1037" name="TickContext_WhenTickIsNegative_Throws(-1)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenTickIsNegative_Throws(-1)" methodname="TickContext_WhenTickIsNegative_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="1267448032" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000051" asserts="0">
+                <test-case id="1037" name="TickContext_WhenTickIsNegative_Throws(-1)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenTickIsNegative_Throws(-1)" methodname="TickContext_WhenTickIsNegative_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="302530675" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000056" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
-                <test-case id="1038" name="TickContext_WhenTickIsNegative_Throws(int.MinValue)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenTickIsNegative_Throws(int.MinValue)" methodname="TickContext_WhenTickIsNegative_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="1623323753" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000018" asserts="0">
+                <test-case id="1038" name="TickContext_WhenTickIsNegative_Throws(int.MinValue)" fullname="RoadCombat.Tests.EditMode.TickContextTests.TickContext_WhenTickIsNegative_Throws(int.MinValue)" methodname="TickContext_WhenTickIsNegative_Throws" classname="RoadCombat.Tests.EditMode.TickContextTests" runstate="Runnable" seed="459282564" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000020" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
@@ -269,372 +269,372 @@
                 </test-case>
               </test-suite>
             </test-suite>
-            <test-suite type="TestFixture" id="1047" name="TouchInputStateTests" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" testcasecount="22" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.003165" total="22" passed="22" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1047" name="TouchInputStateTests" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" testcasecount="22" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.003458" total="22" passed="22" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1057" name="TouchInputState_WhenAccelerateHeldWithoutAutoAccelerate_ThrottleIsOne" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenAccelerateHeldWithoutAutoAccelerate_ThrottleIsOne" methodname="TouchInputState_WhenAccelerateHeldWithoutAutoAccelerate_ThrottleIsOne" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1744506904" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000382" asserts="0">
+              <test-case id="1057" name="TouchInputState_WhenAccelerateHeldWithoutAutoAccelerate_ThrottleIsOne" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenAccelerateHeldWithoutAutoAccelerate_ThrottleIsOne" methodname="TouchInputState_WhenAccelerateHeldWithoutAutoAccelerate_ThrottleIsOne" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="473817025" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000452" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1055" name="TouchInputState_WhenAutoAccelerateEnabledAndNoBrake_ThrottleIsOne" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenAutoAccelerateEnabledAndNoBrake_ThrottleIsOne" methodname="TouchInputState_WhenAutoAccelerateEnabledAndNoBrake_ThrottleIsOne" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1801128475" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000053" asserts="0">
+              <test-case id="1055" name="TouchInputState_WhenAutoAccelerateEnabledAndNoBrake_ThrottleIsOne" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenAutoAccelerateEnabledAndNoBrake_ThrottleIsOne" methodname="TouchInputState_WhenAutoAccelerateEnabledAndNoBrake_ThrottleIsOne" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="569616728" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000064" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1051" name="TouchInputState_WhenBothSteerButtonsHeld_SteerIsNeutral" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenBothSteerButtonsHeld_SteerIsNeutral" methodname="TouchInputState_WhenBothSteerButtonsHeld_SteerIsNeutral" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="574715043" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000041" asserts="0">
+              <test-case id="1051" name="TouchInputState_WhenBothSteerButtonsHeld_SteerIsNeutral" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenBothSteerButtonsHeld_SteerIsNeutral" methodname="TouchInputState_WhenBothSteerButtonsHeld_SteerIsNeutral" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1388982369" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000046" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1053" name="TouchInputState_WhenBrakeAndAccelerateHeld_BrakeOverridesThrottle" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenBrakeAndAccelerateHeld_BrakeOverridesThrottle" methodname="TouchInputState_WhenBrakeAndAccelerateHeld_BrakeOverridesThrottle" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="2103233074" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000054" asserts="0">
+              <test-case id="1053" name="TouchInputState_WhenBrakeAndAccelerateHeld_BrakeOverridesThrottle" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenBrakeAndAccelerateHeld_BrakeOverridesThrottle" methodname="TouchInputState_WhenBrakeAndAccelerateHeld_BrakeOverridesThrottle" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="418275664" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000054" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1056" name="TouchInputState_WhenBrakeReleasedWithAutoAccelerate_ThrottleResumes" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenBrakeReleasedWithAutoAccelerate_ThrottleResumes" methodname="TouchInputState_WhenBrakeReleasedWithAutoAccelerate_ThrottleResumes" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1256165241" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000128" asserts="0">
+              <test-case id="1056" name="TouchInputState_WhenBrakeReleasedWithAutoAccelerate_ThrottleResumes" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenBrakeReleasedWithAutoAccelerate_ThrottleResumes" methodname="TouchInputState_WhenBrakeReleasedWithAutoAccelerate_ThrottleResumes" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1459691828" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000133" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1054" name="TouchInputState_WhenBrakingWithAutoAccelerate_ThrottleIsZero" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenBrakingWithAutoAccelerate_ThrottleIsZero" methodname="TouchInputState_WhenBrakingWithAutoAccelerate_ThrottleIsZero" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1145052202" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000050" asserts="0">
+              <test-case id="1054" name="TouchInputState_WhenBrakingWithAutoAccelerate_ThrottleIsZero" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenBrakingWithAutoAccelerate_ThrottleIsZero" methodname="TouchInputState_WhenBrakingWithAutoAccelerate_ThrottleIsZero" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="450273211" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000053" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1062" name="TouchInputState_WhenCancelAll_ClearsHeldControls" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenCancelAll_ClearsHeldControls" methodname="TouchInputState_WhenCancelAll_ClearsHeldControls" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="11866411" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000265" asserts="0">
+              <test-case id="1062" name="TouchInputState_WhenCancelAll_ClearsHeldControls" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenCancelAll_ClearsHeldControls" methodname="TouchInputState_WhenCancelAll_ClearsHeldControls" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="846626149" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000272" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1063" name="TouchInputState_WhenCancelAll_ClearsPendingSpecialAndRecoverEdges" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenCancelAll_ClearsPendingSpecialAndRecoverEdges" methodname="TouchInputState_WhenCancelAll_ClearsPendingSpecialAndRecoverEdges" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="725873810" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000046" asserts="0">
+              <test-case id="1063" name="TouchInputState_WhenCancelAll_ClearsPendingSpecialAndRecoverEdges" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenCancelAll_ClearsPendingSpecialAndRecoverEdges" methodname="TouchInputState_WhenCancelAll_ClearsPendingSpecialAndRecoverEdges" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1948517469" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000053" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1069" name="TouchInputState_WhenComposed_FireHeldStaysTrueWhileHeld" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenComposed_FireHeldStaysTrueWhileHeld" methodname="TouchInputState_WhenComposed_FireHeldStaysTrueWhileHeld" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1182165216" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000049" asserts="0">
+              <test-case id="1069" name="TouchInputState_WhenComposed_FireHeldStaysTrueWhileHeld" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenComposed_FireHeldStaysTrueWhileHeld" methodname="TouchInputState_WhenComposed_FireHeldStaysTrueWhileHeld" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1014696060" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000051" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1048" name="TouchInputState_WhenNothingHeld_ComposesNeutral" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenNothingHeld_ComposesNeutral" methodname="TouchInputState_WhenNothingHeld_ComposesNeutral" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="2010972101" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000098" asserts="0">
+              <test-case id="1048" name="TouchInputState_WhenNothingHeld_ComposesNeutral" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenNothingHeld_ComposesNeutral" methodname="TouchInputState_WhenNothingHeld_ComposesNeutral" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1750206570" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000101" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1052" name="TouchInputState_WhenOneSteerButtonReleased_SteersWithRemainingButton" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenOneSteerButtonReleased_SteersWithRemainingButton" methodname="TouchInputState_WhenOneSteerButtonReleased_SteersWithRemainingButton" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1872065726" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000041" asserts="0">
+              <test-case id="1052" name="TouchInputState_WhenOneSteerButtonReleased_SteersWithRemainingButton" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenOneSteerButtonReleased_SteersWithRemainingButton" methodname="TouchInputState_WhenOneSteerButtonReleased_SteersWithRemainingButton" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="283272381" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000047" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1061" name="TouchInputState_WhenPointerCancelled_RemovesPointerFromAllControlsOnly" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenPointerCancelled_RemovesPointerFromAllControlsOnly" methodname="TouchInputState_WhenPointerCancelled_RemovesPointerFromAllControlsOnly" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1596036097" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000117" asserts="0">
+              <test-case id="1061" name="TouchInputState_WhenPointerCancelled_RemovesPointerFromAllControlsOnly" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenPointerCancelled_RemovesPointerFromAllControlsOnly" methodname="TouchInputState_WhenPointerCancelled_RemovesPointerFromAllControlsOnly" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="293402244" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000131" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1067" name="TouchInputState_WhenRecoverPressed_EdgeReportedOncePerCompose" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenRecoverPressed_EdgeReportedOncePerCompose" methodname="TouchInputState_WhenRecoverPressed_EdgeReportedOncePerCompose" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="362584475" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000047" asserts="0">
+              <test-case id="1067" name="TouchInputState_WhenRecoverPressed_EdgeReportedOncePerCompose" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenRecoverPressed_EdgeReportedOncePerCompose" methodname="TouchInputState_WhenRecoverPressed_EdgeReportedOncePerCompose" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1135683322" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000053" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1059" name="TouchInputState_WhenReleaseRepeatedOrUnknown_StaysClear" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenReleaseRepeatedOrUnknown_StaysClear" methodname="TouchInputState_WhenReleaseRepeatedOrUnknown_StaysClear" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="89153511" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000059" asserts="0">
+              <test-case id="1059" name="TouchInputState_WhenReleaseRepeatedOrUnknown_StaysClear" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenReleaseRepeatedOrUnknown_StaysClear" methodname="TouchInputState_WhenReleaseRepeatedOrUnknown_StaysClear" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1228920836" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000061" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1058" name="TouchInputState_WhenSamePointerPressesControlTwice_StaysHeldOnce" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenSamePointerPressesControlTwice_StaysHeldOnce" methodname="TouchInputState_WhenSamePointerPressesControlTwice_StaysHeldOnce" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1311004726" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000072" asserts="0">
+              <test-case id="1058" name="TouchInputState_WhenSamePointerPressesControlTwice_StaysHeldOnce" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenSamePointerPressesControlTwice_StaysHeldOnce" methodname="TouchInputState_WhenSamePointerPressesControlTwice_StaysHeldOnce" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1286199866" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000079" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1064" name="TouchInputState_WhenSpecialPressed_EdgeReportedOncePerCompose" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenSpecialPressed_EdgeReportedOncePerCompose" methodname="TouchInputState_WhenSpecialPressed_EdgeReportedOncePerCompose" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1532279430" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000053" asserts="0">
+              <test-case id="1064" name="TouchInputState_WhenSpecialPressed_EdgeReportedOncePerCompose" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenSpecialPressed_EdgeReportedOncePerCompose" methodname="TouchInputState_WhenSpecialPressed_EdgeReportedOncePerCompose" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="389387005" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000061" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1065" name="TouchInputState_WhenSpecialReleasedAndPressedAgain_EdgeReportedAgain" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenSpecialReleasedAndPressedAgain_EdgeReportedAgain" methodname="TouchInputState_WhenSpecialReleasedAndPressedAgain_EdgeReportedAgain" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1260537753" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000061" asserts="0">
+              <test-case id="1065" name="TouchInputState_WhenSpecialReleasedAndPressedAgain_EdgeReportedAgain" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenSpecialReleasedAndPressedAgain_EdgeReportedAgain" methodname="TouchInputState_WhenSpecialReleasedAndPressedAgain_EdgeReportedAgain" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1369345176" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000065" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1050" name="TouchInputState_WhenSteerRightHeld_SteersRight" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenSteerRightHeld_SteersRight" methodname="TouchInputState_WhenSteerRightHeld_SteersRight" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="2094180970" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000038" asserts="0">
+              <test-case id="1050" name="TouchInputState_WhenSteerRightHeld_SteersRight" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenSteerRightHeld_SteersRight" methodname="TouchInputState_WhenSteerRightHeld_SteersRight" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1068219442" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000043" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1049" name="TouchInputState_WhenThreePointersHoldDifferentControls_ComposesSimultaneousInput" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenThreePointersHoldDifferentControls_ComposesSimultaneousInput" methodname="TouchInputState_WhenThreePointersHoldDifferentControls_ComposesSimultaneousInput" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1261742602" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000121" asserts="0">
+              <test-case id="1049" name="TouchInputState_WhenThreePointersHoldDifferentControls_ComposesSimultaneousInput" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenThreePointersHoldDifferentControls_ComposesSimultaneousInput" methodname="TouchInputState_WhenThreePointersHoldDifferentControls_ComposesSimultaneousInput" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="635542521" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000149" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1068" name="TouchInputState_WhenTwoPointersHoldOverlappingControls_PointerCountIsDistinct" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenTwoPointersHoldOverlappingControls_PointerCountIsDistinct" methodname="TouchInputState_WhenTwoPointersHoldOverlappingControls_PointerCountIsDistinct" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="2117673325" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000042" asserts="0">
+              <test-case id="1068" name="TouchInputState_WhenTwoPointersHoldOverlappingControls_PointerCountIsDistinct" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenTwoPointersHoldOverlappingControls_PointerCountIsDistinct" methodname="TouchInputState_WhenTwoPointersHoldOverlappingControls_PointerCountIsDistinct" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="473401522" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000040" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1066" name="TouchInputState_WhenTwoPointersPressHeldSpecial_EdgeNotRetriggered" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenTwoPointersPressHeldSpecial_EdgeNotRetriggered" methodname="TouchInputState_WhenTwoPointersPressHeldSpecial_EdgeNotRetriggered" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1940546034" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000047" asserts="0">
+              <test-case id="1066" name="TouchInputState_WhenTwoPointersPressHeldSpecial_EdgeNotRetriggered" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenTwoPointersPressHeldSpecial_EdgeNotRetriggered" methodname="TouchInputState_WhenTwoPointersPressHeldSpecial_EdgeNotRetriggered" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="1671353532" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000053" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1060" name="TouchInputState_WhenTwoPointersShareControl_ReleaseKeepsOtherPointerHeld" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenTwoPointersShareControl_ReleaseKeepsOtherPointerHeld" methodname="TouchInputState_WhenTwoPointersShareControl_ReleaseKeepsOtherPointerHeld" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="323333045" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000073" asserts="0">
+              <test-case id="1060" name="TouchInputState_WhenTwoPointersShareControl_ReleaseKeepsOtherPointerHeld" fullname="RoadCombat.Tests.EditMode.TouchInputStateTests.TouchInputState_WhenTwoPointersShareControl_ReleaseKeepsOtherPointerHeld" methodname="TouchInputState_WhenTwoPointersShareControl_ReleaseKeepsOtherPointerHeld" classname="RoadCombat.Tests.EditMode.TouchInputStateTests" runstate="Runnable" seed="206896846" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000088" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-suite type="TestFixture" id="1070" name="VehicleInputFrameTests" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.001662" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1070" name="VehicleInputFrameTests" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.001804" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1083" name="VehicleInputFrame_WhenAxisIsInfinity_ClampsToBound" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenAxisIsInfinity_ClampsToBound" methodname="VehicleInputFrame_WhenAxisIsInfinity_ClampsToBound" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="184948474" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000089" asserts="0">
+              <test-case id="1083" name="VehicleInputFrame_WhenAxisIsInfinity_ClampsToBound" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenAxisIsInfinity_ClampsToBound" methodname="VehicleInputFrame_WhenAxisIsInfinity_ClampsToBound" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1425368855" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000106" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1082" name="VehicleInputFrame_WhenAxisIsNaN_TreatsAxisAsZero" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenAxisIsNaN_TreatsAxisAsZero" methodname="VehicleInputFrame_WhenAxisIsNaN_TreatsAxisAsZero" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="368343944" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000055" asserts="0">
+              <test-case id="1082" name="VehicleInputFrame_WhenAxisIsNaN_TreatsAxisAsZero" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenAxisIsNaN_TreatsAxisAsZero" methodname="VehicleInputFrame_WhenAxisIsNaN_TreatsAxisAsZero" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="35313024" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000060" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-suite type="ParameterizedMethod" id="1081" name="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000284" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <test-suite type="ParameterizedMethod" id="1081" name="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000264" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
                 <properties />
-                <test-case id="1079" name="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne(2.0f,1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne(2.0f,1.0f)" methodname="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="2109566032" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000068" asserts="0">
+                <test-case id="1079" name="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne(2.0f,1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne(2.0f,1.0f)" methodname="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1994513975" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000070" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
-                <test-case id="1080" name="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne(-1.0f,0.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne(-1.0f,0.0f)" methodname="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="464953856" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000014" asserts="0">
+                <test-case id="1080" name="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne(-1.0f,0.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne(-1.0f,0.0f)" methodname="VehicleInputFrame_WhenBrakeOutOfRange_ClampsToZeroOne" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1862629981" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000016" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
               </test-suite>
-              <test-case id="1071" name="VehicleInputFrame_WhenNeutral_HasZeroAxesAndNoButtons" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenNeutral_HasZeroAxesAndNoButtons" methodname="VehicleInputFrame_WhenNeutral_HasZeroAxesAndNoButtons" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1435020117" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000090" asserts="0">
+              <test-case id="1071" name="VehicleInputFrame_WhenNeutral_HasZeroAxesAndNoButtons" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenNeutral_HasZeroAxesAndNoButtons" methodname="VehicleInputFrame_WhenNeutral_HasZeroAxesAndNoButtons" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1176775291" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000092" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-suite type="ParameterizedMethod" id="1075" name="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000208" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <test-suite type="ParameterizedMethod" id="1075" name="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000324" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
                 <properties />
-                <test-case id="1073" name="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange(2.0f,1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange(2.0f,1.0f)" methodname="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1275212162" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000041" asserts="0">
+                <test-case id="1073" name="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange(2.0f,1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange(2.0f,1.0f)" methodname="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="73991360" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000039" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
-                <test-case id="1074" name="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange(-2.0f,-1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange(-2.0f,-1.0f)" methodname="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1008445872" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000017" asserts="0">
+                <test-case id="1074" name="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange(-2.0f,-1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange(-2.0f,-1.0f)" methodname="VehicleInputFrame_WhenSteerOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="789385239" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000017" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
               </test-suite>
-              <test-suite type="ParameterizedMethod" id="1078" name="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000274" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <test-suite type="ParameterizedMethod" id="1078" name="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000241" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
                 <properties />
-                <test-case id="1076" name="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange(2.0f,1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange(2.0f,1.0f)" methodname="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1490690114" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000033" asserts="0">
+                <test-case id="1076" name="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange(2.0f,1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange(2.0f,1.0f)" methodname="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1041891986" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000037" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
-                <test-case id="1077" name="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange(-2.0f,-1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange(-2.0f,-1.0f)" methodname="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1321411787" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000014" asserts="0">
+                <test-case id="1077" name="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange(-2.0f,-1.0f)" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange(-2.0f,-1.0f)" methodname="VehicleInputFrame_WhenThrottleOutOfRange_ClampsToUnitRange" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="114722923" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000015" asserts="0">
                   <properties>
                     <property name="retryIteration" value="0" />
                     <property name="repeatIteration" value="0" />
                   </properties>
                 </test-case>
               </test-suite>
-              <test-case id="1072" name="VehicleInputFrame_WhenWithinRange_PreservesAxesAndButtons" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenWithinRange_PreservesAxesAndButtons" methodname="VehicleInputFrame_WhenWithinRange_PreservesAxesAndButtons" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="889037274" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000074" asserts="0">
+              <test-case id="1072" name="VehicleInputFrame_WhenWithinRange_PreservesAxesAndButtons" fullname="RoadCombat.Tests.EditMode.VehicleInputFrameTests.VehicleInputFrame_WhenWithinRange_PreservesAxesAndButtons" methodname="VehicleInputFrame_WhenWithinRange_PreservesAxesAndButtons" classname="RoadCombat.Tests.EditMode.VehicleInputFrameTests" runstate="Runnable" seed="1268451347" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000086" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-suite type="TestFixture" id="1084" name="VehicleMathTests" fullname="RoadCombat.Tests.EditMode.VehicleMathTests" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.002817" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="TestFixture" id="1084" name="VehicleMathTests" fullname="RoadCombat.Tests.EditMode.VehicleMathTests" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.002766" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1096" name="ClampLateralForce_WhenAboveGrip_ClampsToNormalLoadTimesGrip" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenAboveGrip_ClampsToNormalLoadTimesGrip" methodname="ClampLateralForce_WhenAboveGrip_ClampsToNormalLoadTimesGrip" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1029921170" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000116" asserts="0">
+              <test-case id="1096" name="ClampLateralForce_WhenAboveGrip_ClampsToNormalLoadTimesGrip" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenAboveGrip_ClampsToNormalLoadTimesGrip" methodname="ClampLateralForce_WhenAboveGrip_ClampsToNormalLoadTimesGrip" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1985461106" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000108" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1099" name="ClampLateralForce_WhenInputsInvalid_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenInputsInvalid_ReturnsZero" methodname="ClampLateralForce_WhenInputsInvalid_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="730989323" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000074" asserts="0">
+              <test-case id="1099" name="ClampLateralForce_WhenInputsInvalid_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenInputsInvalid_ReturnsZero" methodname="ClampLateralForce_WhenInputsInvalid_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="2056776089" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000059" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1097" name="ClampLateralForce_WhenNegativeAboveGrip_ClampsToNegativeLimit" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenNegativeAboveGrip_ClampsToNegativeLimit" methodname="ClampLateralForce_WhenNegativeAboveGrip_ClampsToNegativeLimit" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="533926671" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000035" asserts="0">
+              <test-case id="1097" name="ClampLateralForce_WhenNegativeAboveGrip_ClampsToNegativeLimit" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenNegativeAboveGrip_ClampsToNegativeLimit" methodname="ClampLateralForce_WhenNegativeAboveGrip_ClampsToNegativeLimit" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="321622685" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000038" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1098" name="ClampLateralForce_WhenNormalLoadZero_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenNormalLoadZero_ReturnsZero" methodname="ClampLateralForce_WhenNormalLoadZero_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="66250044" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000031" asserts="0">
+              <test-case id="1098" name="ClampLateralForce_WhenNormalLoadZero_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenNormalLoadZero_ReturnsZero" methodname="ClampLateralForce_WhenNormalLoadZero_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1075477347" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000036" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1095" name="ClampLateralForce_WhenWithinGrip_ReturnsUnchanged" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenWithinGrip_ReturnsUnchanged" methodname="ClampLateralForce_WhenWithinGrip_ReturnsUnchanged" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="526044353" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000032" asserts="0">
+              <test-case id="1095" name="ClampLateralForce_WhenWithinGrip_ReturnsUnchanged" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ClampLateralForce_WhenWithinGrip_ReturnsUnchanged" methodname="ClampLateralForce_WhenWithinGrip_ReturnsUnchanged" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="549136380" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000031" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1102" name="CombinedTractionScale_WhenForcesZero_ReturnsOne" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenForcesZero_ReturnsOne" methodname="CombinedTractionScale_WhenForcesZero_ReturnsOne" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="326928952" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000066" asserts="0">
+              <test-case id="1102" name="CombinedTractionScale_WhenForcesZero_ReturnsOne" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenForcesZero_ReturnsOne" methodname="CombinedTractionScale_WhenForcesZero_ReturnsOne" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1012805096" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000067" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1104" name="CombinedTractionScale_WhenInputsInvalid_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenInputsInvalid_ReturnsZero" methodname="CombinedTractionScale_WhenInputsInvalid_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="834140779" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000055" asserts="0">
+              <test-case id="1104" name="CombinedTractionScale_WhenInputsInvalid_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenInputsInvalid_ReturnsZero" methodname="CombinedTractionScale_WhenInputsInvalid_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="600713315" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000052" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1101" name="CombinedTractionScale_WhenOverTraction_ScalesToMaxOverMagnitude" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenOverTraction_ScalesToMaxOverMagnitude" methodname="CombinedTractionScale_WhenOverTraction_ScalesToMaxOverMagnitude" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1438102921" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000048" asserts="0">
+              <test-case id="1101" name="CombinedTractionScale_WhenOverTraction_ScalesToMaxOverMagnitude" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenOverTraction_ScalesToMaxOverMagnitude" methodname="CombinedTractionScale_WhenOverTraction_ScalesToMaxOverMagnitude" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1880874222" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000046" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1103" name="CombinedTractionScale_WhenTractionZeroWithForce_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenTractionZeroWithForce_ReturnsZero" methodname="CombinedTractionScale_WhenTractionZeroWithForce_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="764896834" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000031" asserts="0">
+              <test-case id="1103" name="CombinedTractionScale_WhenTractionZeroWithForce_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenTractionZeroWithForce_ReturnsZero" methodname="CombinedTractionScale_WhenTractionZeroWithForce_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="279905342" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000032" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1100" name="CombinedTractionScale_WhenWithinTraction_ReturnsOne" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenWithinTraction_ReturnsOne" methodname="CombinedTractionScale_WhenWithinTraction_ReturnsOne" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="216508933" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000028" asserts="0">
+              <test-case id="1100" name="CombinedTractionScale_WhenWithinTraction_ReturnsOne" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.CombinedTractionScale_WhenWithinTraction_ReturnsOne" methodname="CombinedTractionScale_WhenWithinTraction_ReturnsOne" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="924094244" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000040" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1087" name="ComputeSpringForce_WhenBodyExtendsAway_SubtractsDamping" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenBodyExtendsAway_SubtractsDamping" methodname="ComputeSpringForce_WhenBodyExtendsAway_SubtractsDamping" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1095928965" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000056" asserts="0">
+              <test-case id="1087" name="ComputeSpringForce_WhenBodyExtendsAway_SubtractsDamping" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenBodyExtendsAway_SubtractsDamping" methodname="ComputeSpringForce_WhenBodyExtendsAway_SubtractsDamping" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1862035481" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000062" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1086" name="ComputeSpringForce_WhenBodyMovesTowardGround_AddsDamping" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenBodyMovesTowardGround_AddsDamping" methodname="ComputeSpringForce_WhenBodyMovesTowardGround_AddsDamping" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="685791657" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000031" asserts="0">
+              <test-case id="1086" name="ComputeSpringForce_WhenBodyMovesTowardGround_AddsDamping" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenBodyMovesTowardGround_AddsDamping" methodname="ComputeSpringForce_WhenBodyMovesTowardGround_AddsDamping" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="947095352" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000035" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1085" name="ComputeSpringForce_WhenCompressedAtRest_ReturnsStiffnessTimesCompression" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenCompressedAtRest_ReturnsStiffnessTimesCompression" methodname="ComputeSpringForce_WhenCompressedAtRest_ReturnsStiffnessTimesCompression" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="270816675" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000038" asserts="0">
+              <test-case id="1085" name="ComputeSpringForce_WhenCompressedAtRest_ReturnsStiffnessTimesCompression" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenCompressedAtRest_ReturnsStiffnessTimesCompression" methodname="ComputeSpringForce_WhenCompressedAtRest_ReturnsStiffnessTimesCompression" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="799176689" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000034" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1092" name="ComputeSpringForce_WhenCompressionNegative_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenCompressionNegative_ReturnsZero" methodname="ComputeSpringForce_WhenCompressionNegative_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1059327624" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000028" asserts="0">
+              <test-case id="1092" name="ComputeSpringForce_WhenCompressionNegative_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenCompressionNegative_ReturnsZero" methodname="ComputeSpringForce_WhenCompressionNegative_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1645803712" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000032" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1090" name="ComputeSpringForce_WhenDampingExceedsSpringForce_NeverPullsGround" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenDampingExceedsSpringForce_NeverPullsGround" methodname="ComputeSpringForce_WhenDampingExceedsSpringForce_NeverPullsGround" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1054880059" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000034" asserts="0">
+              <test-case id="1090" name="ComputeSpringForce_WhenDampingExceedsSpringForce_NeverPullsGround" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenDampingExceedsSpringForce_NeverPullsGround" methodname="ComputeSpringForce_WhenDampingExceedsSpringForce_NeverPullsGround" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1215205363" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000031" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1094" name="ComputeSpringForce_WhenInputsAreInfinite_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenInputsAreInfinite_ReturnsZero" methodname="ComputeSpringForce_WhenInputsAreInfinite_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1370216900" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000063" asserts="0">
+              <test-case id="1094" name="ComputeSpringForce_WhenInputsAreInfinite_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenInputsAreInfinite_ReturnsZero" methodname="ComputeSpringForce_WhenInputsAreInfinite_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1038580494" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000066" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1093" name="ComputeSpringForce_WhenInputsAreNaN_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenInputsAreNaN_ReturnsZero" methodname="ComputeSpringForce_WhenInputsAreNaN_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="228682729" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000067" asserts="0">
+              <test-case id="1093" name="ComputeSpringForce_WhenInputsAreNaN_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenInputsAreNaN_ReturnsZero" methodname="ComputeSpringForce_WhenInputsAreNaN_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="37976344" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000080" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1091" name="ComputeSpringForce_WhenOverMaxForce_ClampsToMaxForce" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenOverMaxForce_ClampsToMaxForce" methodname="ComputeSpringForce_WhenOverMaxForce_ClampsToMaxForce" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="338601544" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000030" asserts="0">
+              <test-case id="1091" name="ComputeSpringForce_WhenOverMaxForce_ClampsToMaxForce" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenOverMaxForce_ClampsToMaxForce" methodname="ComputeSpringForce_WhenOverMaxForce_ClampsToMaxForce" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1017321343" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000030" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1089" name="ComputeSpringForce_WhenZeroCompressionAndExtending_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenZeroCompressionAndExtending_ReturnsZero" methodname="ComputeSpringForce_WhenZeroCompressionAndExtending_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="272934242" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000030" asserts="0">
+              <test-case id="1089" name="ComputeSpringForce_WhenZeroCompressionAndExtending_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenZeroCompressionAndExtending_ReturnsZero" methodname="ComputeSpringForce_WhenZeroCompressionAndExtending_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="869770484" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000033" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1088" name="ComputeSpringForce_WhenZeroCompressionAtRest_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenZeroCompressionAtRest_ReturnsZero" methodname="ComputeSpringForce_WhenZeroCompressionAtRest_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1339611368" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000030" asserts="0">
+              <test-case id="1088" name="ComputeSpringForce_WhenZeroCompressionAtRest_ReturnsZero" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.ComputeSpringForce_WhenZeroCompressionAtRest_ReturnsZero" methodname="ComputeSpringForce_WhenZeroCompressionAtRest_ReturnsZero" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1526394754" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000031" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1107" name="SpeedSteerFactor_WhenAboveMaxSpeed_ClampsToMinFactor" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenAboveMaxSpeed_ClampsToMinFactor" methodname="SpeedSteerFactor_WhenAboveMaxSpeed_ClampsToMinFactor" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1026699081" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000071" asserts="0">
+              <test-case id="1107" name="SpeedSteerFactor_WhenAboveMaxSpeed_ClampsToMinFactor" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenAboveMaxSpeed_ClampsToMinFactor" methodname="SpeedSteerFactor_WhenAboveMaxSpeed_ClampsToMinFactor" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1706217209" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000071" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1106" name="SpeedSteerFactor_WhenAtMaxSpeed_ReturnsMinFactor" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenAtMaxSpeed_ReturnsMinFactor" methodname="SpeedSteerFactor_WhenAtMaxSpeed_ReturnsMinFactor" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1747178852" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000035" asserts="0">
+              <test-case id="1106" name="SpeedSteerFactor_WhenAtMaxSpeed_ReturnsMinFactor" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenAtMaxSpeed_ReturnsMinFactor" methodname="SpeedSteerFactor_WhenAtMaxSpeed_ReturnsMinFactor" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1575692811" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000034" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1110" name="SpeedSteerFactor_WhenCustomMinFactor_RespectsBound" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenCustomMinFactor_RespectsBound" methodname="SpeedSteerFactor_WhenCustomMinFactor_RespectsBound" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1916734226" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000033" asserts="0">
+              <test-case id="1110" name="SpeedSteerFactor_WhenCustomMinFactor_RespectsBound" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenCustomMinFactor_RespectsBound" methodname="SpeedSteerFactor_WhenCustomMinFactor_RespectsBound" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="970948375" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000035" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1108" name="SpeedSteerFactor_WhenHalfMaxSpeed_LerpsTowardMinFactor" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenHalfMaxSpeed_LerpsTowardMinFactor" methodname="SpeedSteerFactor_WhenHalfMaxSpeed_LerpsTowardMinFactor" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1045956856" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000029" asserts="0">
+              <test-case id="1108" name="SpeedSteerFactor_WhenHalfMaxSpeed_LerpsTowardMinFactor" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenHalfMaxSpeed_LerpsTowardMinFactor" methodname="SpeedSteerFactor_WhenHalfMaxSpeed_LerpsTowardMinFactor" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="117866276" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000033" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1111" name="SpeedSteerFactor_WhenInputsInvalid_ReturnsFullSteer" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenInputsInvalid_ReturnsFullSteer" methodname="SpeedSteerFactor_WhenInputsInvalid_ReturnsFullSteer" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="796996771" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000042" asserts="0">
+              <test-case id="1111" name="SpeedSteerFactor_WhenInputsInvalid_ReturnsFullSteer" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenInputsInvalid_ReturnsFullSteer" methodname="SpeedSteerFactor_WhenInputsInvalid_ReturnsFullSteer" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1752817886" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000047" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1109" name="SpeedSteerFactor_WhenSpeedNegative_UsesMagnitude" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenSpeedNegative_UsesMagnitude" methodname="SpeedSteerFactor_WhenSpeedNegative_UsesMagnitude" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1902384902" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000032" asserts="0">
+              <test-case id="1109" name="SpeedSteerFactor_WhenSpeedNegative_UsesMagnitude" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenSpeedNegative_UsesMagnitude" methodname="SpeedSteerFactor_WhenSpeedNegative_UsesMagnitude" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="1200860759" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000034" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1105" name="SpeedSteerFactor_WhenStopped_ReturnsFullSteer" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenStopped_ReturnsFullSteer" methodname="SpeedSteerFactor_WhenStopped_ReturnsFullSteer" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="109518675" result="Passed" start-time="2026-12-16 05:50:52Z" end-time="2026-12-16 05:50:52Z" duration="0.000033" asserts="0">
+              <test-case id="1105" name="SpeedSteerFactor_WhenStopped_ReturnsFullSteer" fullname="RoadCombat.Tests.EditMode.VehicleMathTests.SpeedSteerFactor_WhenStopped_ReturnsFullSteer" methodname="SpeedSteerFactor_WhenStopped_ReturnsFullSteer" classname="RoadCombat.Tests.EditMode.VehicleMathTests" runstate="Runnable" seed="74725130" result="Passed" start-time="2026-12-16 06:11:30Z" end-time="2026-12-16 06:11:30Z" duration="0.000035" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />

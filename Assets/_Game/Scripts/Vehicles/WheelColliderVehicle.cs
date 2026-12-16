@@ -30,7 +30,8 @@ namespace RoadCombat.Vehicles
         public float maxSpeedKmh = 100f;
         public float fixedTimestep = 1f / 30f;
         public float recoverCooldownSeconds = 1f;
-        public Vector3 centerOfMass = new Vector3(0f, 0.5f, 0f);
+        public Vector3 centerOfMass = new Vector3(0f, 0.25f, 0f);
+        public float antiRollStiffness = 9000f;
 
         private Rigidbody body;
         private IDriverInput driver;
@@ -122,7 +123,7 @@ namespace RoadCombat.Vehicles
             currentSteer = Mathf.MoveTowards(currentSteer, frame.Steer, Mathf.Max(0.01f, steerRate) * dt);
 
             float steerAngle = maxSteerAngle
-                * SuspensionMath.SpeedSteerFactor(absForwardSpeed, maxSpeedMs)
+                * SuspensionMath.SpeedSteerFactor(absForwardSpeed, maxSpeedMs, 0.45f)
                 * currentSteer;
             CurrentSteerAngle = steerAngle;
 
@@ -155,6 +156,46 @@ namespace RoadCombat.Vehicles
                     wheel.motorTorque = motorTorque;
                     wheel.brakeTorque = wheelBrakeTorque;
                 }
+            }
+
+            ApplyAntiRoll();
+        }
+
+        /// <summary>Modest anti-roll bars per axle keep the high graybox body from tipping into turns.</summary>
+        private void ApplyAntiRoll()
+        {
+            if (wheels == null || wheels.Length < 4 || body == null) return;
+            ApplyAntiRollAxle(wheels[0], wheels[1]);
+            ApplyAntiRollAxle(wheels[2], wheels[3]);
+        }
+
+        private void ApplyAntiRollAxle(WheelCollider left, WheelCollider right)
+        {
+            if (left == null || right == null) return;
+
+            bool groundedLeft = left.GetGroundHit(out WheelHit hitLeft);
+            bool groundedRight = right.GetGroundHit(out WheelHit hitRight);
+            if (!groundedLeft && !groundedRight) return;
+
+            float travelLeft = 1f;
+            float travelRight = 1f;
+            if (groundedLeft)
+            {
+                travelLeft = (-left.transform.InverseTransformPoint(hitLeft.point).y - left.radius) / Mathf.Max(0.01f, left.suspensionDistance);
+            }
+            if (groundedRight)
+            {
+                travelRight = (-right.transform.InverseTransformPoint(hitRight.point).y - right.radius) / Mathf.Max(0.01f, right.suspensionDistance);
+            }
+
+            float force = (travelLeft - travelRight) * antiRollStiffness;
+            if (groundedLeft)
+            {
+                body.AddForceAtPosition(left.transform.up * -force, left.transform.position, ForceMode.Force);
+            }
+            if (groundedRight)
+            {
+                body.AddForceAtPosition(right.transform.up * force, right.transform.position, ForceMode.Force);
             }
         }
 
