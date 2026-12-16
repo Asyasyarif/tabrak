@@ -68,7 +68,7 @@ Pemain memilih kendaraan dengan karakteristik berbeda, masuk arena, mencari senj
 | Arena | 1 graybox 250–350 m | 1 original arena, hingga sekitar 500 m bila lolos budget | 3+ arena |
 | Kendaraan | 1 chassis | 3 kendaraan | 8+ |
 | Total kendaraan aktif | 1 player + 1 bot | 1 player + 3 bot | 6–8 total bila profiling lolos |
-| Weapon | 1 basic weapon | 5 weapon types termasuk basic | Weapon combo / advanced variants |
+| Weapon | 1 basic machine gun | 6 weapon types termasuk basic (1 basic + 5 pickup) | Weapon combo / advanced variants |
 | Special | 1 sederhana | 1 per kendaraan | Advanced / combo abilities |
 | Destruction | 1 breakable prop | 3 kelas props + 1 scripted event | Larger structures / arena changes |
 | Modes | Sandbox | Deathmatch offline | Survival, challenge, campaign |
@@ -304,15 +304,27 @@ Prototype tuning ranges (illustrative): mass 900–1800 kg, speed 80–120 km/h,
 
 | ID | Weapon | Behavior | Balancing knobs |
 |---|---|---|---|
-| W00 | Basic blaster | Low damage hitscan, infinite basic ammo | Fire interval, spread, range, heat optional |
+| W00 | Machine gun (basic) | Low damage hitscan, infinite ammo, always mounted on every vehicle, never a pickup | Fire interval, spread, range, heat optional |
 | W01 | Pulse projectile | Visible straight-moving arcade projectile | Speed, ammo, damage, lifetime |
 | W02 | Guided orb | Soft lock and limited steering projectile | Turn rate, lock cone, range, damage |
 | W03 | Ground shock | Area effect at a selected location or nearby radius | Radius, telegraph, cooldown, falloff |
 | W04 | Scatter burst | Short-range multi-pellet attack | Cone, pellet count, spread, ammo |
+| W05 | Proximity mine | Deployed stationary trap, arms after delay, triggers on approaching enemy vehicle | Arm delay, trigger radius, damage, lifetime, active world cap |
 
 Game weapons are fictional abstract arcade mechanics, not realistic weapon simulations. Use configurable damage/ammo/cooldown. In MVP free-for-all, all other vehicles are opponents; self-damage only if explicitly enabled for a weapon. Every hit has source, team, weapon ID, damage type, contact point, impulse and simulation tick. Separate damage calculation from effect rendering.
 
-Pickup flow: spawn at curated nodes; detect eligible vehicle; add ammo or replace according to selected loadout rules; play feedback; disable object; respawn after configurable delay. Duplicate pickups refill to cap. Basic weapon always available. Special ability has independent cooldown. Default loadout 1 basic + 1 pickup slot + 1 special; additional slots optional after touch usability test.
+Pickup flow: detect eligible vehicle; add ammo or replace according to selected loadout rules; play feedback; disable object; respawn after configurable delay using the randomized placement in §6.3.1. Duplicate pickups refill to cap. The machine gun (W00) is always mounted and is never placed as a pickup. Vehicle special ability has independent cooldown and is a separate system from pickup weapons — keep the two names apart in code and docs. Default loadout 1 basic + 1 pickup slot + 1 special ability; additional slots optional after touch usability test.
+
+### 6.3.1 Weapon pickup placement (randomized per match)
+
+Pickups are placed by an algorithm, not fixed authoring, so players cannot learn a static layout.
+
+- **Candidate slot pool:** arena data holds a validated slot pool (`pickupSlots`) — points with verified ground, clearance, reachability and no overlap with obstacle geometry. Generated at authoring time by the arena tool (grid sample + validation) or authored by hand; runtime never spawns a pickup outside this pool. Raw random coordinates are rejected: they land in geometry or unreachable spots.
+- **Selection at match start:** pick `activePickupCount` slots from the pool with weighted random without replacement (weights in `ArenaDefinition`, default equal). Constraints: min spacing 25 m between active slots, min 30 m from any vehicle spawn, and at least one slot within 40 m of the arena center so there is always a contested pickup.
+- **Type assignment:** each active slot draws a pickup weapon type (W01–W05) from a weighted table. W00 is never assigned. Avoid repeating the same type on adjacent active slots while an alternative type exists.
+- **Respawn migration:** when a pickup is collected, do not blindly restore the same slot and type. After the respawn delay, re-run selection among currently free slots and reroll the type; the same slot/type pair must not repeat twice in a row if an alternative exists. A slow pickup therefore cannot be camped for the same weapon.
+- **Determinism and tests:** one RNG stream seeded from the match seed, sub-stream for placements. Same seed reproduces the same layout; seed is recorded in match logs/results. Bots query the active pickup registry only, never hardcoded positions.
+- **Fallback:** if constraints cannot be satisfied for `activePickupCount`, relax min spacing first, then fall back to pool order. Never emit an invalid slot or fewer pickups than a fixed minimum.
 
 ### 6.4 Arena design
 
@@ -328,6 +340,24 @@ Arena contains spawn points, weapon nodes, health nodes (optional), waypoints an
 - Tier 3: large dynamic destruction / deformation deferred.
 
 Debris is cosmetic unless explicitly designated; use separate collision layer, disable collision or sleep/return to pool. Keep gameplay-authoritative collider transitions deterministic enough for local testing. Update route availability only when navigable geometry changes.
+
+### 6.5.1 Vehicle damage presentation
+
+Vehicle health drives visible damage: the lower the health, the more wrecked the car looks and the more it smokes. Presentation only — it never changes handling, damage taken or match rules.
+
+| Stage | Health ratio | Visual |
+|---|---|---|
+| Intact | > 0.75 | Clean body, no smoke |
+| Damaged | 0.75–0.50 | Scuffs and darkened panels, first thin smoke wisps |
+| Wrecked | 0.50–0.25 | Heavier body tint, steady engine smoke, occasional sparks |
+| Critical | < 0.25 | Thick dark smoke, flame at the engine, HUD low-health warning and audio cue |
+
+- One pure function maps health ratio to stage (`DamageStage.FromHealth`), unit tested at each threshold boundary. Presentation reacts to the health-change event and caches the stage; no per-frame polling allocation.
+- Effects are per-vehicle and pooled: one smoke system and one flame toggle per vehicle, rate/colour switched by stage, disabled at Intact. Never instantiate a particle system per hit.
+- Body tint uses `MaterialPropertyBlock` or a pre-authored damage mask, so no material instances are cloned at runtime.
+- No mesh deformation and no decal spam: the wrecked look comes from staged tint plus smoke, matching the tier 0 / tier 3 exclusions in §6.5.
+- Quality profiles may lower smoke rate and particle count; they never change the stage, health or combat behaviour.
+- Respawn and pool reset return the vehicle to Intact and clear residual smoke, fire and tint.
 
 ### 6.6 Progression
 
@@ -389,10 +419,10 @@ Platform boundary: define small interfaces for lifecycle, haptics, thermal state
 
 | Asset | Fields (initial) |
 |---|---|
-| VehicleDefinition | id, displayNameKey, prefab, mass, inertia settings, suspension, engine curve, speed limit, grip, steering curve, maxHealth, abilityId |
+| VehicleDefinition | id, displayNameKey, prefab, mass, inertia settings, suspension, engine curve, speed limit, grip, steering curve, maxHealth, damageStageThresholds, abilityId |
 | WeaponDefinition | id, type, ammoCap, fireInterval, damage, speed, lifetime, range, spread, lockCone, VFX/SFX refs |
 | AbilityDefinition | id, duration, cooldown, effect type, magnitude, activation constraints, feedback |
-| ArenaDefinition | id, scene reference, bounds, spawn groups, pickup config, match defaults |
+| ArenaDefinition | id, scene reference, bounds, spawn groups, pickup slot pool, placement weights and limits, match defaults |
 | SurfaceProfile | id, longitudinal/lateral grip, rolling drag, effect/audio refs |
 | QualityProfile | targetFPS, renderScale, shadows, particle/debris caps, LOD bias, audio voice cap |
 | MatchRules | duration, score limit, respawn delay, spawn protection, victory/tie policy |
@@ -513,12 +543,17 @@ In 10 seeded test matches, bots can reach pickups, select targets, fire under va
 | Parameter | Starting hypothesis |
 |---|---|
 | Vehicle max health | 100 standard; 90 light, 150 heavy |
-| Basic attack | 4 damage; 0.35 s interval; 35 m range |
+| Machine gun attack | 4 damage; 0.35 s interval; 35 m range |
 | Pulse pickup | 18 damage; 6 ammo; 0.8 s interval |
 | Guided pickup | 24 damage; 3 ammo; 1.5 s interval |
 | Ground shock | 16 damage max; 3 ammo; visible area telegraph |
 | Scatter | 5 pellets x 3 damage max; 5 ammo |
-| Pickup respawn | 12–20 s per node |
+| Proximity mine | 30 damage; 3 ammo; 0.75 s arm delay; 3 m trigger radius; 45 s lifetime; 6 active world-wide |
+| Pickup respawn | 12–20 s per slot, slot and type reselected from pool |
+| Active pickup slots | 5 for a 4-vehicle match; scale with vehicle count |
+| Pickup placement | 25 m min slot spacing; 30 m min from spawns; 1 slot within 40 m of center |
+| Damage stages | Intact > 0.75; Damaged 0.75–0.50; Wrecked 0.50–0.25; Critical < 0.25 |
+| Damage smoke budget | 1 pooled smoke system per vehicle, max 4 concurrent; rate capped by quality profile |
 | Special cooldown | 15–25 s; data-driven |
 | Spawn invulnerability | 2 s or until attack |
 
@@ -526,7 +561,7 @@ Treat all values as game tuning, not promises. Evaluate time-to-elimination, wea
 
 ### 10.4 Combat acceptance
 
-Basic attack can fire on hold, pickup grants ammo, zero ammo falls back to basic without softlock, attacks cannot happen after death or pause, dead vehicle increments score once, special cannot be spammed, duplicate collision callbacks do not duplicate damage, pooling survives repeated use, and target assist does not lock through obstacles. Verify on Android and iOS with simultaneous steering and fire. Add automated tests for cooldown, ammo cap, falloff, immunity and kill attribution.
+Machine gun can fire on hold, pickup grants ammo, zero ammo falls back to machine gun without softlock, attacks cannot happen after death or pause, dead vehicle increments score once, special ability cannot be spammed, duplicate collision callbacks do not duplicate damage, pooling survives repeated use, and target assist does not lock through obstacles. Pickup placement tests: same seed yields the same layout, constraints (spacing, spawn distance, center slot) hold, no slot repeats twice in a row, every active slot is reachable, and the empty-pool fallback never emits invalid slots. Damage presentation tests: stage changes exactly at its threshold, stage is presentation-only (handling and damage numbers unchanged), pool reset returns the vehicle to Intact, and smoke stays inside the quality particle cap. Verify on Android and iOS with simultaneous steering and fire. Add automated tests for cooldown, ammo cap, falloff, immunity and kill attribution.
 
 ## 11. Mobile input, camera and UX
 
@@ -792,7 +827,7 @@ This is an ordered execution plan, not an elapsed-time promise. One agent task s
 | M1.04 | WheelCollider vs raycast suspension spike | M1.02–03 | comparative capture + ADR |
 | M1.05 | Final vehicle motor, grip, jump, drift, recovery | M1.04 | handling scenario tests + owner playtest |
 | M2.01 | Health, damage resolver, match clock, inventory | M1 | damage/cooldown tests |
-| M2.02 | Basic fire, targeting and impact feedback | M2.01 | touch combat on physical device |
+| M2.02 | Basic fire, targeting and impact feedback | M2.01 | touch combat on physical device; damage stage transitions verified |
 | M2.03 | Pooled projectile and pickup spawn lifecycle | M2.02 | ammo/pool/reuse tests |
 | M2.04 | Death, respawn, score and match end | M2.03 | repeatable full deathmatch |
 | M3.01 | Waypoint editor, graph/path solver | M1 | route and blocked edge tests |
@@ -801,7 +836,7 @@ This is an ordered execution plan, not an elapsed-time promise. One agent task s
 | M4.01 | Original arena layout, 4 spawn points + pickups | M3 | encounter density playtest |
 | M4.02 | Breakable props + authored structure event | M4.01 | graph update + debris cap tests |
 | M4.03 | Three original vehicles and abilities | M2, M4.01 | valid configs, selection, balance pass |
-| M4.04 | Remaining weapon types and HUD feedback | M2, M4.03 | five types usable, ammo/cooldown tests |
+| M4.04 | Remaining weapon types and HUD feedback | M2, M4.03 | six types usable, ammo/cooldown and pickup placement tests |
 | M5.01 | Main menu, garage, pause, results, tutorial | M4 | full touch-only flow |
 | M5.02 | Versioned save/settings/unlocks | M5.01 | migration/corruption/offline tests |
 | M5.03 | Art/audio polish, LOD, safe area, accessibility | M4–5 | Android/iOS screenshots and UX check |

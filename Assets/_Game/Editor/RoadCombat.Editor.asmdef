@@ -5,6 +5,7 @@
         "RoadCombat.Core",
         "RoadCombat.Gameplay",
         "RoadCombat.Presentation",
+        "RoadCombat.Vehicles",
         "UnityEngine.UI",
         "Unity.InputSystem"
     ],

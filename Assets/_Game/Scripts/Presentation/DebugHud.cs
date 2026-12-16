@@ -1,3 +1,4 @@
+using RoadCombat.Gameplay;
 using RoadCombat.Gameplay.Input;
 using UnityEngine;
 
@@ -11,6 +12,7 @@ namespace RoadCombat.Presentation
     {
         public TouchInputDriver driver;
         public GrayboxTargetMover mover;
+        public MonoBehaviour vehicleBehaviour;
 
         private GUIStyle labelStyle;
         private int fontSize;
@@ -52,6 +54,10 @@ namespace RoadCombat.Presentation
             {
                 text += $"special={mover.SpecialPressCount} recover={mover.RecoverPressCount} fire={mover.FirePressCount}\n" +
                         $"target={mover.transform.position} speed={mover.CurrentSpeed:0.0}";
+            }
+            if (vehicleBehaviour is IVehicleTelemetry telemetry)
+            {
+                text += "\n" + telemetry.DebugText;
             }
 
             Rect safe = Screen.safeArea;
