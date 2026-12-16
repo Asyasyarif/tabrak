@@ -1,7 +1,13 @@
 {
     "name": "RoadCombat.Editor",
     "rootNamespace": "RoadCombat.Editor",
-    "references": [],
+    "references": [
+        "RoadCombat.Core",
+        "RoadCombat.Gameplay",
+        "RoadCombat.Presentation",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
     "includePlatforms": [
         "Editor"
     ],

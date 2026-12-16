@@ -1,0 +1,16 @@
+{
+    "name": "RoadCombat.Gameplay",
+    "rootNamespace": "RoadCombat.Gameplay",
+    "references": [
+        "RoadCombat.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
