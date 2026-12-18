@@ -38,17 +38,20 @@ namespace RoadCombat.Presentation
             if (driver != null)
             {
                 // Read held state only; never Sample() here because that consumes edge latches.
-                bool left = driver.IsHeld(TouchControl.SteerLeft);
-                bool right = driver.IsHeld(TouchControl.SteerRight);
+                bool stick = driver.IsSteerStickActive;
                 bool accel = driver.IsHeld(TouchControl.Accelerate);
                 bool brake = driver.IsHeld(TouchControl.Brake);
                 bool fire = driver.IsHeld(TouchControl.Fire);
-                float steer = (right ? 1f : 0f) - (left ? 1f : 0f);
-                float brakeAxis = brake ? 1f : 0f;
-                float throttle = brake ? 0f : ((accel || driver.autoAccelerate) ? 1f : 0f);
+                float steer = driver.Steer;
+                float stickThrottle = driver.StickThrottle;
+                float stickBrake = driver.StickBrake;
+                float brakeAxis = Mathf.Max(brake ? 1f : 0f, stickBrake);
+                float throttle = Mathf.Max((accel || driver.autoAccelerate) ? 1f : 0f, stickThrottle);
+                if (brakeAxis > 0f) throttle = 0f;
                 text += $"pointers={driver.ActivePointerCount}\n" +
-                        $"L={left} R={right} Acc={accel} Brake={brake} Fire={fire}\n" +
-                        $"steer={steer:0.00} throttle={throttle:0.00} brake={brakeAxis:0.00}\n";
+                        $"Stick={stick} Acc={accel} Brake={brake} Fire={fire}\n" +
+                        $"steer={steer:0.00} throttle={throttle:0.00} brake={brakeAxis:0.00}\n" +
+                        $"stickThrottle={stickThrottle:0.00} stickBrake={stickBrake:0.00}\n";
             }
             if (mover != null)
             {
@@ -58,6 +61,9 @@ namespace RoadCombat.Presentation
             if (vehicleBehaviour is IVehicleTelemetry telemetry)
             {
                 text += "\n" + telemetry.DebugText;
+                text += "\nlights brake=" + (telemetry.IsBraking ? "ON" : "off")
+                    + " reverse=" + (telemetry.IsReversing ? "ON" : "off");
+                if (!string.IsNullOrEmpty(telemetry.TuningText)) text += "\n" + telemetry.TuningText;
             }
 
             Rect safe = Screen.safeArea;

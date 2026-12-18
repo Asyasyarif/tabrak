@@ -15,6 +15,29 @@ namespace RoadCombat.Presentation
         public TouchInputDriver driver;
         public TouchControl control;
 
+        public RoadCombat.Vehicles.RaycastVehicle recoveryVehicle;
+        private CanvasGroup recoveryGroup;
+
+        private void Start()
+        {
+            if (control != TouchControl.Recover || recoveryVehicle == null) return;
+            recoveryGroup = gameObject.AddComponent<CanvasGroup>();
+            UpdateVisibility();
+        }
+
+        private void LateUpdate()
+        {
+            if (recoveryGroup != null) UpdateVisibility();
+        }
+
+        private void UpdateVisibility()
+        {
+            bool ready = recoveryVehicle != null && recoveryVehicle.CanRecover;
+            if (recoveryGroup.blocksRaycasts == ready && recoveryGroup.alpha == (ready ? 1f : 0f)) return;
+            recoveryGroup.alpha = ready ? 1f : 0f;
+            recoveryGroup.blocksRaycasts = ready;
+        }
+
         private readonly List<int> pressedPointers = new List<int>();
 
         public void OnPointerDown(PointerEventData eventData)

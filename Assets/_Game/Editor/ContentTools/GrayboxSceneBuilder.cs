@@ -60,9 +60,10 @@ namespace RoadCombat.Editor
             CreateCube("Cover_E", new Vector3(6f, 1.5f, 38f), new Vector3(10f, 3f, 4f), Quaternion.identity, obstacleMat);
             CreateCube("Cover_F", new Vector3(-38f, 1.5f, -8f), new Vector3(4f, 3f, 12f), Quaternion.identity, obstacleMat);
 
-            // Simple ramps (rotated boxes).
-            CreateCube("Ramp_N", new Vector3(0f, 2.2f, 34f), new Vector3(12f, 1f, 16f), Quaternion.Euler(-14f, 0f, 0f), rampMat);
-            CreateCube("Ramp_S", new Vector3(-10f, 2.2f, -34f), new Vector3(12f, 1f, 16f), Quaternion.Euler(14f, 0f, 0f), rampMat);
+            // Simple ramps (rotated boxes). Center y = 8*sin14 - 0.5*cos14 = 1.45 puts each ramp's
+            // leading edge top surface at ground level: a wedge, not a 0.75 m step that flips cars.
+            CreateCube("Ramp_N", new Vector3(0f, 1.45f, 34f), new Vector3(12f, 1f, 16f), Quaternion.Euler(-14f, 0f, 0f), rampMat);
+            CreateCube("Ramp_S", new Vector3(-10f, 1.45f, -34f), new Vector3(12f, 1f, 16f), Quaternion.Euler(14f, 0f, 0f), rampMat);
 
             var inputGo = new GameObject("TouchInput");
             var driver = inputGo.AddComponent<TouchInputDriver>();
@@ -104,14 +105,15 @@ namespace RoadCombat.Editor
 
             var bottomLeft = new Vector2(0f, 0f);
             var bottomRight = new Vector2(1f, 0f);
-            CreateButton(canvasGo.transform, "SteerLeft", TouchControl.SteerLeft, driver, bottomLeft, bottomLeft, new Vector2(40f, 40f), new Vector2(200f, 200f), new Color(0.2f, 0.45f, 0.9f, 0.35f));
-            CreateButton(canvasGo.transform, "SteerRight", TouchControl.SteerRight, driver, bottomLeft, bottomLeft, new Vector2(260f, 40f), new Vector2(200f, 200f), new Color(0.2f, 0.45f, 0.9f, 0.35f));
+            SceneBuilderKit.CreateLookZone(canvasGo.transform, rig);
+            SceneBuilderKit.CreateSteerStick(canvasGo.transform, driver);
 
             CreateButton(canvasGo.transform, "Recover", TouchControl.Recover, driver, bottomRight, bottomRight, new Vector2(-520f, 40f), new Vector2(160f, 200f), new Color(0.5f, 0.5f, 0.5f, 0.35f));
             CreateButton(canvasGo.transform, "Fire", TouchControl.Fire, driver, bottomRight, bottomRight, new Vector2(-280f, 40f), new Vector2(200f, 200f), new Color(0.9f, 0.25f, 0.2f, 0.35f));
             CreateButton(canvasGo.transform, "Special", TouchControl.Special, driver, bottomRight, bottomRight, new Vector2(-280f, 260f), new Vector2(200f, 200f), new Color(0.6f, 0.3f, 0.9f, 0.35f));
             CreateButton(canvasGo.transform, "Accelerate", TouchControl.Accelerate, driver, bottomRight, bottomRight, new Vector2(-40f, 40f), new Vector2(200f, 200f), new Color(0.2f, 0.7f, 0.3f, 0.35f));
             CreateButton(canvasGo.transform, "Brake", TouchControl.Brake, driver, bottomRight, bottomRight, new Vector2(-40f, 260f), new Vector2(200f, 200f), new Color(0.9f, 0.55f, 0.15f, 0.35f));
+            SceneBuilderKit.CreateResetCameraButton(canvasGo.transform, rig);
 
             var esGo = new GameObject("EventSystem");
             esGo.AddComponent<EventSystem>();

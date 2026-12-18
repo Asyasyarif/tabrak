@@ -17,9 +17,9 @@ namespace RoadCombat.Gameplay.Input
             _recover = false;
         }
 
-        public VehicleInputFrame Consume(float steer, float throttle, float brake, bool fireHeld)
+        public VehicleInputFrame Consume(float steer, float throttle, float brake, bool fireHeld, bool handbrakeHeld = false)
         {
-            var frame = new VehicleInputFrame(steer, throttle, brake, fireHeld, _special, _recover);
+            var frame = new VehicleInputFrame(steer, throttle, brake, fireHeld, _special, _recover, handbrakeHeld);
             _special = false;
             _recover = false;
             return frame;

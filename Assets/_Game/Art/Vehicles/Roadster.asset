@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 7ac64d44df2e40428598d8685d30ede7, type: 3}
+  m_Name: Roadster
+  inertiaScale: 1
+  visualFootprintFraction: 0.7
+  visualDroopSpeed: 2.5
+  visualCompressSpeed: 12
+  mass: 940
+  suspensionRestLength: 0.48
+  springStiffness: 20400
+  bumpDamper: 1800
+  reboundDamper: 1300
+  bumpStopZoneFraction: 0.45
+  bumpStopStiffness: 250000
+  bumpZoneDamper: 50000
+  maxSpringForce: 250000
+  engineForcePerWheel: 2400
+  brakeForcePerWheel: 9000
+  maxSteerAngle: 37
+  steerResponsePerSecond: 4.6
+  steerReturnPerSecond: 6
+  lateralGrip: 1.8
+  rearGripMultiplier: 1.1
+  peakSlipAngle: 7
+  slideGripFraction: 0.8
+  maxCorneringAccel: 16
+  steerSlipAllowance: 6
+  rollInfluence: 0.4
+  antiRollStiffness: 20000
+  airUprightStrength: 8
+  airUprightDeadbandDegrees: 30
+  airUprightRampDegrees: 5
+  airAngularDamping: 0.35
+  airSafetyDamping: 3
+  partialContactAngularDamping: 0.8
+  maxAirAngularAccel: 12
+  airRiseGravityMultiplier: 1.15
+  airFallGravityMultiplier: 1.55
+  airGravityApexBlend: 0.75
+  maxFallSpeed: 22
+  fallSpeedSoftZone: 4
+  touchdownGripRampSeconds: 0.15
+  touchdownGripStartFraction: 0.6
+  landingTelemetrySeconds: 2
+  landingBounceSpeedThreshold: 0.4
+  rollingResistance: 2.5
+  staticHoldSpeed: 0.75
+  useTyreRelaxation: 1
+  lateralRelaxationLength: 0.3
+  longitudinalRelaxationLength: 0.05
+  relaxationMinSpeed: 0.5
+  maxSpeedKmh: 115
+  recoverCooldownSeconds: 1
+  centerOfMass: {x: 0, y: -0.2, z: 0}
+  driftMinSpeed: 8
+  driftRearGrip: 0.46
+  driftReleaseSeconds: 0.36
+  recoveryDelay: 1.5
+  reverseSpeedKmh: 32

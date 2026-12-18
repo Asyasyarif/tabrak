@@ -40,7 +40,7 @@ Semua angka performa, kapasitas, ukuran arena, dan konten di dokumen ini adalah 
 
 ### 1.1 Vision
 
-Pemain memilih kendaraan dengan karakteristik berbeda, masuk arena, mencari senjata, menyerang kendaraan musuh sambil memanfaatkan terrain, objek yang bisa dihancurkan, lompatan dan kesempatan melakukan special attack. Pertandingan berdurasi pendek dan dapat dimainkan kembali tanpa koneksi internet.
+Pemain memilih kendaraan dengan karakteristik berbeda, masuk arena, mencari senjata, menyerang kendaraan musuh sambil memanfaatkan terrain, objek yang bisa dihancurkan, lompatan dan kesempatan melakukan special attack. Pertandingan berdurasi pendek dan dapat dimainkan kembali tanpa koneksi internet. Tema: rustic post-apocalyptic wasteland — kendaraan salvage di jalan raya gurun yang retak dan scrapyard (§12.1).
 
 ### 1.2 Design pillars
 
@@ -56,8 +56,51 @@ Pemain memilih kendaraan dengan karakteristik berbeda, masuk arena, mencari senj
 - Gunakan referensi Vigilante 8 untuk menganalisis konsep dan mekanisme umum, bukan untuk menyalin implementasi, karakter, nama, logo, model, musik, dialog, map layout, atau special attack yang khas secara identik.
 - Nama proyek sementara tidak boleh dipublikasikan tanpa clearance merek.
 - Jangan menggunakan ripped assets, ROM extraction, atau konten tanpa izin.
+- Referensi mood (termasuk key art/gambar pihak ketiga, mis. suasana jalan raya gurun dan junk truck) hanya untuk arah suasana; jangan menyalin kendaraan, logo, nama, karakter, key art, atau desain yang dapat dikenali dari game/film mana pun (mis. Apocalypter, Mad Max franchise, Vigilante 8, Twisted Metal).
+- Gambar referensi pihak ketiga tidak di-commit ke repo; simpan tautan/catatan saja di moodboard (mis. `docs/design/art-bible.md`) dengan provenance. Semua asset yang dirilis harus original atau berlisensi dan tercatat di `ThirdPartyNotices.md`.
 - Simpan `ThirdPartyNotices.md` dan asset provenance (URL sumber, pembuat, lisensi, receipt jika relevan, modifikasi, tanggal).
 - Periksa syarat komersial Unity, package, asset store dan generator AI sebelum release; keputusan lisensi final perlu owner review.
+
+### 1.4 Komposisi referensi: Vigilante 8 vs Twisted Metal (TODO — belum dieksekusi)
+
+Dua referensi genre dipakai dengan porsi berbeda. Seluruh penilaian di bawah adalah opini desain subjektif owner, bukan benchmark teknis atau angka performa; jangan dikutip sebagai hasil pengukuran.
+
+| Aspek | Vigilante 8: 2nd Offense | Twisted Metal 2 |
+|---|---|---|
+| Gameplay | Taktis, eksploratif | Cepat, agresif |
+| Fisika mobil | Natural, terasa berat dan bermomentum | Arcade ekstrem |
+| Handling | Berat, suspensi terasa | Cepat dan responsif |
+| Arena | Luas dan interaktif | Berorientasi pertempuran |
+| Destruction | Interaksi arena penting | Destruction + area rahasia |
+| Senjata | Pickup, special weapon, combo | Pickup, special weapon, energy attack |
+| Progresi | Salvage system | Tidak ada salvage |
+| Transformasi | Hover, air, medan khusus | Tidak ada |
+| Campaign | Quest dengan objektif | Turnamen |
+| Suasana | Retro 1970-an, sci-fi | Dark, dystopian |
+| Musik | Funk dan disco | Rock dan metal |
+
+Penilaian desain subjektif (V8 / TM2): vehicle physics 9/6, combat intensity 8/10, environment interaction 10/8, vehicle progression 9/5, character & lore 8/9, accessibility 7/9, tactical 9/8, variety 9/8.
+
+Target komposisi: **60% Vigilante 8** (fondasi core gameplay), **25% Twisted Metal** (pengalaman combat), **15% inovasi dan identitas original**.
+
+Prioritas tertinggi: **mekanika fisika kendaraan**. Urutan kerja: berat & suspensi → traksi/grip permukaan → momentum, drift, recovery → respons terhadap medan/lereng → interaksi arena. Detail teknis di §8; fisika tidak dikorbankan demi combat atau polish.
+
+| Fitur | Sumber referensi |
+|---|---|
+| Vehicle physics, suspension system, destructible environment, interactive arena, vehicle upgrade | Vigilante 8 |
+| Combat mechanics, match pacing | Twisted Metal |
+| Character identity | Keduanya |
+| Mobile controls | Desain baru (§11.1) |
+| Multiplayer | Desain baru; tetap di luar MVP (§2.2, §17 expansion) |
+
+Pekerjaan turunan (TODO, gate: porsi ini tidak boleh menambah scope MVP):
+
+- [ ] **(prioritas 1)** Terjemahkan pilar Vigilante 8 (berat, traksi, suspensi, momentum, medan) menjadi parameter handling pada M1.04–M1.05; gate utamanya rasa berkendara di perangkat fisik, jangan mengejar realisme balap.
+- [ ] Tambahkan respons permukaan/lereng dan body roll/weight transfer yang terasa ke §8.2–8.3; cek biaya CPU per wheel di M1.04.
+- [ ] Pertahankan interaksi arena dan destruction sebagai pembeda utama pada M4.01–M4.02.
+- [ ] Pakai Twisted Metal hanya sebagai acuan pacing/responsivitas combat pada M2.02–M2.04 dan tuning M4.04; jangan menyalin karakter, nama, arena, atau special attack.
+- [ ] Catat rasio 60/25/15 dan hasil tuning di `docs/design/` atau ADR setelah playtest; bila bertentangan dengan pilar §1.2, pilar yang menang sampai ada revisi owner.
+- [ ] Salvage/upgrade, hover/amphibious, dan multiplayer tetap di expansion P2 (§2.1) atau setelah approval owner.
 
 ## 2. Scope, priorities and assumptions
 
@@ -292,11 +335,13 @@ Match length initial 3–5 minutes, configurable. MVP default: deathmatch score 
 
 ### 6.2 Example original vehicle roster
 
+Semua kendaraan adalah hasil salvage/scrap-built (las, pelat bekas, roll bar); flavor di bawah hanya presentasi, ID dan mekanik tetap.
+
 | ID | Archetype | Traits | Special (original concept) |
 |---|---|---|---|
-| V01 | Roadster | Agile, light, moderate speed, lower health | Pulse Dash: short controlled acceleration with cooldown |
-| V02 | Utility truck | Heavy, stable, high durability, wide turn | Impact Guard: temporary frontal damage reduction |
-| V03 | Rally wagon | Balanced, good off-road grip | Traction Surge: temporary grip and acceleration boost |
+| V01 | Roadster | Agile, light, moderate speed, lower health; stripped-down salvaged coupe | Pulse Dash: short controlled acceleration with cooldown |
+| V02 | Utility truck | Heavy, stable, high durability, wide turn; welded-plate utility truck | Impact Guard: temporary frontal damage reduction |
+| V03 | Rally wagon | Balanced, good off-road grip; scrap-built rally wagon | Traction Surge: temporary grip and acceleration boost |
 
 Prototype tuning ranges (illustrative): mass 900–1800 kg, speed 80–120 km/h, HP 90–150, turning radius 5–12 m depending on speed. Real values only after testing. Different mass must affect handling without making lightweight vehicles unplayable. All ability names temporary, subject to IP clearance.
 
@@ -328,7 +373,7 @@ Pickups are placed by an algorithm, not fixed authoring, so players cannot learn
 
 ### 6.4 Arena design
 
-Original prototype arena: abandoned industrial yard / fictional desert service station, with central objective-like pickup, perimeter loop, alternate routes, ramps, cover, breakable props and recovery zones. Avoid copying reference maps. MVP size initially 250–350 m square; expand toward 500 m only if encounter density and device budgets justify it. Ensure meaningful combat encounter every 10–20 seconds on average (tuning target). No long dead ends unless reward; clear silhouettes and navigation cues.
+Original prototype arena: wasteland desert highway / scrapyard — cracked highway with guardrails, abandoned gas station and scrapyard, sandstone mesas — with central objective-like pickup, perimeter loop, alternate routes, ramps, cover, breakable props and recovery zones. Avoid copying reference maps. MVP size initially 250–350 m square; expand toward 500 m only if encounter density and device budgets justify it. Ensure meaningful combat encounter every 10–20 seconds on average (tuning target). No long dead ends unless reward; clear silhouettes and navigation cues.
 
 Arena contains spawn points, weapon nodes, health nodes (optional), waypoints and links, obstacle tags, off-road zones, bounds, out-of-bounds recovery and authored environmental event trigger. Each spawn validates ground, clearance and distance/visibility from threats. Maintain safe fallback spawn.
 
@@ -347,9 +392,9 @@ Vehicle health drives visible damage: the lower the health, the more wrecked the
 
 | Stage | Health ratio | Visual |
 |---|---|---|
-| Intact | > 0.75 | Clean body, no smoke |
-| Damaged | 0.75–0.50 | Scuffs and darkened panels, first thin smoke wisps |
-| Wrecked | 0.50–0.25 | Heavier body tint, steady engine smoke, occasional sparks |
+| Intact | > 0.75 | Clean body (light rust/grime allowed), no smoke |
+| Damaged | 0.75–0.50 | Scuffs, chipped paint and darkened panels, first thin smoke wisps |
+| Wrecked | 0.50–0.25 | Heavier body tint, loose scrap panels/trim hanging or falling off, steady engine smoke, occasional sparks |
 | Critical | < 0.25 | Thick dark smoke, flame at the engine, HUD low-health warning and audio cue |
 
 - One pure function maps health ratio to stage (`DamageStage.FromHealth`), unit tested at each threshold boundary. Presentation reacts to the health-change event and caches the stage; no per-frame polling allocation.
@@ -419,7 +464,8 @@ Platform boundary: define small interfaces for lifecycle, haptics, thermal state
 
 | Asset | Fields (initial) |
 |---|---|
-| VehicleDefinition | id, displayNameKey, prefab, mass, inertia settings, suspension, engine curve, speed limit, grip, steering curve, maxHealth, damageStageThresholds, abilityId |
+| VehicleDefinition | id, displayNameKey, prefab (built by the §12.3.1 vehicle importer, not hand-assembled per model), handlingProfile ref (§8.7), maxHealth, damageStageThresholds, abilityId |
+| VehicleHandlingProfile | mass & inertia scale, COM offset, top/reverse speed, engine/accel curve, brake force, steering (max lock, speed-steer curve, ramp rates), lateral grip front/rear, slip curve, drift params, suspension (stiffness, bump/rebound damping, travel, bump stop), anti-roll, air control & gravity multiplier, landing params, optional damage-to-handling modifiers (§8.7) |
 | WeaponDefinition | id, type, ammoCap, fireInterval, damage, speed, lifetime, range, spread, lockCone, VFX/SFX refs |
 | AbilityDefinition | id, duration, cooldown, effect type, magnitude, activation constraints, feedback |
 | ArenaDefinition | id, scene reference, bounds, spawn groups, pickup slot pool, placement weights and limits, match defaults |
@@ -463,6 +509,8 @@ Pause is an overlay/substate only where valid. On mobile interruption, clear inp
 
 ## 8. Vehicle physics design
 
+Prioritas #1 produk (lihat §1.4). Gate: rasa berat, suspensi, traksi, momentum, drift dan respons medan harus terasa di perangkat fisik sebelum combat dituning.
+
 ### 8.1 Spike: WheelCollider vs custom raycast
 
 Implement one graybox vehicle using both approaches in isolated scenes. Measure stability, CPU cost, slope, uneven ground, drift, collision, airborne landing, handling feel and code complexity on physical device. Baseline preference custom raycast for arcade flexibility; choose WheelCollider if it achieves feel with less risk and better performance. Record ADR before committing.
@@ -477,7 +525,7 @@ Starting model for each grounded wheel: `F_spring = max(0, k*x - c*v_extension)`
 
 - Grounded: acceleration, braking, reversing, speed-dependent steering.
 - Drift: reduced lateral grip when intentional input/conditions qualify, recover smoothly.
-- Airborne: limited angular torque and camera stabilization; no artificial full control.
+- Airborne: limited angular torque and camera stabilization; no artificial full control; jump/landing detail in §8.6.
 - Upside-down/stuck: show recover button after configurable time; reset at validated safe surface/position; add cooldown; avoid abuse during combat.
 - Disabled: cut drive/fire, play feedback, hand control to match lifecycle.
 - Future transformed locomotion: `ILocomotionMode` adapter for ground/hover/amphibious; preserve shared combat and health. Defer until ground control stable.
@@ -489,6 +537,29 @@ Start with `fixedDeltaTime = 1/30 s` as mobile experiment, compare to 50/60 Hz i
 ### 8.5 Acceptance tests
 
 Vehicle drives forward/reverse, steers at low/high speed, brakes predictably, crosses slopes/bumps, drifts and regains grip, jumps and lands without persistent NaN or runaway force, recovers safely, responds to touch and bot inputs consistently (editor debug input is not a shipped control). Run repeated lap/recovery scenarios, capture video and device profiler traces. Owner playtest approves feel before Combat milestone proceeds.
+
+### 8.6 Airborne and landing feel
+
+Spec only; the M1.04 spike has hard-coded airborne/landing fields, this pass closes in M1.07 (see §17). All values below are initial/illustrative, not measured.
+
+- **Weight in the air:** no floaty jumps. Airborne gravity multiplier (initial illustrative 1.3–2.0×) plus optional fall-speed clamp/downforce so the car comes down with weight. Take-off from a ramp lip is consistent: damp suspension extension at the lip so the car does not randomly nose-dive, kick or pop; preserve horizontal velocity and heading.
+- **Air control:** limited pitch/roll assist only, strength per vehicle profile (§8.7); no full yaw or drive authority in air; upright assist recovers without snapping.
+- **Landing:** progressive suspension compression with a hard bump stop that engages before the body collider can touch the ground; asymmetric damping (firmer bump, softer rebound) to prevent pogo/endless bounce; brief touchdown grip dip (or short reduced lateral grip window) that recovers quickly; landing impulse distributed across contacting wheels so one-side/slope landings do not flip the car; body squash and visual suspension travel; horizontal momentum preserved (no sticky stop or artificial brake on touchdown); flat landings settle upright without flipping.
+- **Presentation:** camera landing dip/shake scaled by impact, respecting reduce-shake (§11.1); dust/spark VFX at contact per surface; landing thud SFX scaled by vertical speed (pooled, §12.4); haptic landing event via §11.5 (lowest-priority trigger); wheel visual travel matches suspension compression.
+- **Telemetry/debug:** debug HUD shows airtime, peak fall speed and landing impulse per wheel and total; editor gizmos draw suspension ray, rest/compressed length, contact point and bump-stop engagement. Debug-only, excluded from shipped HUD.
+- **Acceptance:** PlayMode scenario tests for ramp jump straight, ramp jump angled, one-side/off-center landing, drop from height H (illustrative 2–6 m) and landing on a slope assert: settles upright within settle time, no bounce beyond configured cycles (illustrative 1–2 rebounds), no NaN or runaway force, safe recovery if it settles wrong. Record device capture; owner physical-device playtest approves feel before M1.07 closes.
+
+### 8.7 Per-vehicle handling profiles
+
+Spec only (M1.08). Handling is data-driven; MonoBehaviours read the profile and hold no hard-coded tuning values.
+
+- **Asset:** `VehicleHandlingProfile` ScriptableObject referenced by `VehicleDefinition` (§7.3). Covers mass & inertia scale, COM offset, top/reverse speed, engine/accel curve, brake force, steering (max lock, speed-steer curve, ramp rates), lateral grip front/rear, slip curve, drift params, suspension (stiffness, bump/rebound damping, travel, bump stop), anti-roll, air control & gravity multiplier, landing params, and optional damage-to-handling modifiers.
+- **Model coupling:** the profile owns suspension travel and every handling/speed value. Geometry that used to be hard-coded per model (wheel radius, rest ride height, mount points, arch clamp) is derived by the §12.3.1 import pipeline from the model sidecar; no tuning value may live in a scene builder or MonoBehaviour.
+- **Tyre relaxation (round 12, standard for all raycast vehicles):** every raycast vehicle keeps per-wheel persistent lateral and longitudinal tyre force memory and moves it toward the slip/grip-limited target at a contact-speed relaxation rate, `alpha = clamp01((|v_contact| + relaxationMinSpeed) * dt / relaxationLength)`; each handling profile exposes `useTyreRelaxation`, `lateralRelaxationLength`, `longitudinalRelaxationLength` and `relaxationMinSpeed` per vehicle. Acceptance tests cover parked-on-slope (inside grip stays put without jitter; steeper than grip slides smoothly) and low-speed stop-and-go jitter against the legacy instant-force baseline (`useTyreRelaxation=false`). Applies to the raycast controller (ADR-002 recommended controller); `WheelColliderVehicle` keeps PhysX tyres and is not ported.
+- **Validation:** runtime-safe validation on load/apply (positive ranges, sane clamps, required curves non-null, safe fallbacks) with failures surfaced by the §7.3 editor validator and EditMode tests. Editor live-tuning in Play Mode with "save back to asset"; optional dev-only on-device tuning panel behind a development flag, stripped from release builds.
+- **Vehicle character (§6.2):** V01 Roadster light/agile — low mass, quick turn-in, more sensitive to airtime; V02 Utility truck heavy/stable — high mass/momentum, pushes lighter cars in collisions, longer braking, wide turning circle, planted landings; V03 Rally wagon balanced — mid mass with stronger off-road grip. Illustrative ranges from §6.2 still apply (mass 900–1800 kg, top speed 80–120 km/h). Heavier must feel weighty without becoming sluggish; every profile stays playable with touch controls (§11.1).
+- **Metrics:** measured per-profile values recorded in `docs/design/` (not estimates): 0–60 km/h time, top speed, turn radius at two speeds, braking distance, jump/landing result.
+- **Acceptance:** shared handling scenario suite (§8.5 + §8.6) runs against every profile; profile validation tests pass; import visual checks pass per vehicle (§12.3.1); metrics table in `docs/design/`; owner playtest confirms the vehicles feel distinct and each is playable on touch.
 
 ## 9. AI opponent system
 
@@ -523,11 +594,11 @@ In 10 seeded test matches, bots can reach pickups, select targets, fire under va
 
 1. Touch input updates intent; selected weapon and ability state are queried from runtime inventory.
 2. `WeaponController` validates match state, owner health, ammo, cooldown and fire mode. Use simulation time rather than system clock. Reject firing during pause/countdown/death.
-3. `TargetingService` resolves candidates from bounded overlap queries or active vehicle registry; filter by alive state, range, field of view and line of sight; preserve a selected target with hysteresis.
+3. `TargetingService` resolves candidates from bounded overlap queries or active vehicle registry; filter by alive state, range, field of view and line of sight; preserve a selected target with hysteresis. The lock-on is for homing specials only (prototype rocket); the machine gun never auto-targets — it fires straight along the vehicle's fixed gun line (vehicle forward pitched down 1.5° about the vehicle's right axis, so it follows vehicle pitch/roll and meets ground targets) from the measured barrel-tip socket with tiny spread (owner decision, round 13, gun pitch round 13-fix).
 4. Successful fire consumes ammunition exactly once, starts cooldown, emits gameplay event and creates a pooled projectile or resolves hitscan. Failed validation must not consume ammo.
 5. Projectile records shooter ID and generation token, damage config snapshot, lifetime and collision mask; resolve first valid hit via sweep between positions to avoid tunneling. Ignore shooter where required. Return to pool exactly once on hit/timeout.
 6. `DamageResolver` calculates shield/armor, damage falloff, invulnerability and death. Clamp health, emit event once, separate physical impulse from HP. Do not use VFX callbacks to trigger damage.
-7. Presentation consumes fire/hit/death events for audio, HUD, camera impulse, particle and haptics (optional). No presentation callback modifies authoritative score.
+7. Presentation consumes fire/hit/death events for audio, HUD, camera impulse, particle and haptics (optional; see §11.5). No presentation callback modifies authoritative score.
 
 ### 10.2 Damage and special effects
 
@@ -543,7 +614,7 @@ In 10 seeded test matches, bots can reach pickups, select targets, fire under va
 | Parameter | Starting hypothesis |
 |---|---|
 | Vehicle max health | 100 standard; 90 light, 150 heavy |
-| Machine gun attack | 4 damage; 0.35 s interval; 35 m range |
+| Machine gun attack | 0.95 damage per shot; 0.083 s interval (12 rounds/s at 60 Hz); 35 m range; 0.8° spread; fixed forward aim pitched down 1.5° about vehicle right (config `gunPitchDegrees`); hold-to-fire with no overheat lockout (owner round 13, DPS ≈ legacy 4 dmg / 0.35 s = 11.4) |
 | Pulse pickup | 18 damage; 6 ammo; 0.8 s interval |
 | Guided pickup | 24 damage; 3 ammo; 1.5 s interval |
 | Ground shock | 16 damage max; 3 ammo; visible area telegraph |
@@ -559,9 +630,11 @@ In 10 seeded test matches, bots can reach pickups, select targets, fire under va
 
 Treat all values as game tuning, not promises. Evaluate time-to-elimination, weapon pick rate, wasted shots and player perception. Change one group of variables per playtest; keep balance config under Git.
 
+**Owner decision, round 13 (2026-12-16) — machine gun:** fixed forward aim (no auto-aim, no bending toward a lock; the gun line is vehicle forward pitched down a fixed `gunPitchDegrees` = 1.5° about the vehicle's right axis so the 1.133 m barrel tip meets 0..1.12 m ground targets at 6–30 m and the pitch follows vehicle pitch/roll; the crosshair is the truthful screen projection of the gun line's first hit, else the max-range point, from the barrel tip; shot direction and crosshair aim point share one `AimMath.GunDirection` function); hold-to-fire forever with no overheat lockout (heat is cosmetic only: barrel smoke + HUD bar); 12 rounds/s (0.083 s interval) at 0.95 damage per shot so DPS stays near the original 4 / 0.35 s; muzzle flash, tracer start and hit ray all originate at the measured minigun barrel-tip socket on the hood. The rocket special keeps its homing lock-on and its own roof socket; the HUD lock ring is the rocket's (violet, "RKT LOCK").
+
 ### 10.4 Combat acceptance
 
-Machine gun can fire on hold, pickup grants ammo, zero ammo falls back to machine gun without softlock, attacks cannot happen after death or pause, dead vehicle increments score once, special ability cannot be spammed, duplicate collision callbacks do not duplicate damage, pooling survives repeated use, and target assist does not lock through obstacles. Pickup placement tests: same seed yields the same layout, constraints (spacing, spawn distance, center slot) hold, no slot repeats twice in a row, every active slot is reachable, and the empty-pool fallback never emits invalid slots. Damage presentation tests: stage changes exactly at its threshold, stage is presentation-only (handling and damage numbers unchanged), pool reset returns the vehicle to Intact, and smoke stays inside the quality particle cap. Verify on Android and iOS with simultaneous steering and fire. Add automated tests for cooldown, ammo cap, falloff, immunity and kill attribution.
+Machine gun can fire on hold continuously (60 s with no lockout), fires straight along the fixed gun line (vehicle forward pitched down 1.5° about the vehicle's right axis) from the barrel-tip socket (no auto-aim toward a locked target), hits a dummy straight ahead at 6, 15 and 30 m from the real 1.133 m muzzle height, the crosshair projects the actual gun-line aim point (first hit else max range, hidden behind camera, tinted on an enemy, on the shot line), pickup grants ammo, zero ammo falls back to machine gun without softlock, attacks cannot happen after death or pause, dead vehicle increments score once, special ability cannot be spammed, duplicate collision callbacks do not duplicate damage, pooling survives repeated use, and the rocket lock does not lock through obstacles. Pickup placement tests: same seed yields the same layout, constraints (spacing, spawn distance, center slot) hold, no slot repeats twice in a row, every active slot is reachable, and the empty-pool fallback never emits invalid slots. Damage presentation tests: stage changes exactly at its threshold, stage is presentation-only (handling and damage numbers unchanged), pool reset returns the vehicle to Intact, and smoke stays inside the quality particle cap. Verify on Android and iOS with simultaneous steering and fire. Add automated tests for cooldown, ammo cap, falloff, immunity and kill attribution.
 
 ## 11. Mobile input, camera and UX
 
@@ -602,11 +675,40 @@ Third-person chase camera with configurable distance, pitch, look-ahead and damp
 
 On physical Android and iOS: drive + steer + fire simultaneously; no stuck input after notification shade/Control Center, home/resume, incoming call simulation, Android Back where available, edge gestures or canceled gestures. Test with two hand sizes, left/right orientations and minimum/mid-tier screen. Owner approves control feel. No feature requiring external keyboard/controller to complete core loop.
 
+### 11.5 Dynamic impact haptics
+
+Vibration strength follows impact severity, not a fixed buzz. Local player only; events for bots, off-screen or distant vehicles are discarded.
+
+| Trigger | Source | Notes |
+|---|---|---|
+| Vehicle vs world / vehicle collision | Physics contact: relative velocity or impulse along contact normal | Ignore low-energy scrapes and suspension bumps |
+| Weapon hit / explosion | Damage events from `DamageResolver` | Per-event-type multiplier |
+| Hard landing after jump | Landing event (vertical speed / impulse) | Lowest priority |
+
+- **Severity mapping:** normalize impulse or damage to 0..1 with a minimum threshold, response curve and clamp. Severity drives amplitude and duration: ~10–60 ms light, up to ~150 ms heavy. Data-driven ScriptableObject config: thresholds, curve, per-event-type multipliers, min/max amplitude and duration.
+- **Rate limit and coalescing:** per-event cooldown plus a short coalescing window where the strongest event wins, so continuous scraping or multi-hit bursts do not buzz constantly. Priority: death/explosion > heavy hit > collision > landing.
+- **Architecture:** gameplay emits plain impact events (data only, no platform calls); Presentation `HapticsService` maps events to `IHapticsAdapter` across the §7.2 platform boundary. Gameplay assemblies never reference platform or native APIs.
+- **Adapters:** iOS native (Core Haptics / `UIImpactFeedbackGenerator` with intensity), Android native (`VibrationEffect` one-shot with amplitude where the device reports amplitude control, duration-only fallback otherwise), and a null/fallback adapter (Unity `Handheld.Vibrate()` is fixed-duration only, at best a coarse fallback). Exact native APIs, minimum OS levels and the Unity plugin/bridge approach must be verified against current Apple, Android and Unity documentation at implementation time; do not assume API names from this plan.
+- **Settings and accessibility:** haptic toggle plus intensity (off/low/medium/high), saved locally (§11.1); respect OS-level haptics/vibration settings where available; never required for play; cancel pending or active feedback on pause, focus loss or scene change.
+- **Performance:** no per-frame allocation; impact events processed at most once per frame; no main-thread blocking native calls.
+- **Platform and privacy:** Android `VIBRATE` permission added deliberately and included in the §15.1 manifest/permission review; no new third-party plugin or dependency without license review and a `ThirdPartyNotices.md` entry.
+- **Acceptance:** EditMode tests with a fake adapter cover severity mapping, threshold, cooldown/coalescing and toggle; physical-device check on an iPhone and an Android device (editor and simulator are not evidence) confirms light vs heavy impacts feel distinct and scraping does not buzz continuously; owner approves feel.
+
 ## 12. Art direction, asset pipeline, audio
 
 ### 12.1 Visual language
 
-Original stylized semi-realistic vehicles with readable silhouette, strong body color, distinct proportions, restrained textures and visible battle wear. Industrial/desert setting as first arena; warm dusty ground, cool metal structures, high contrast pickups. Clear impact feedback and telegraphed danger; avoid noisy screen-filling particle effects. Art direction is proposed, not locked owner preference. No imitation of source game branding or identical map geometry.
+**Theme: rustic post-apocalyptic wasteland (owner-chosen).** Detail art di bawah masih proposed, belum dikunci owner.
+
+- **Palette:** warm sun-bleached orange/ochre/rust untuk tanah dan batu, kontras dengan langit teal-blue. Aksen jenuh high-contrast hanya untuk pickup, indikator team/health dan telegraph bahaya, supaya readability tetap kuat di atas palette cokelat; warna kendaraan pemain harus terpisah dari warna terrain.
+- **Materials:** rust, chipped paint, welded scrap plates, rivets, bolted armor, sand/dust grime, worn tyres. Stylized semi-realistic, lewat texture atlas dan trim sheet bersama, bukan map unik per asset.
+- **Vehicle silhouettes:** salvaged muscle cars, pickups dan trucks dengan roll cages, ram plates, spikes, exhaust stacks, roof racks, jerry cans, crates. Proporsi dan siluet harus terbaca di skala mobile; hindari greeble detail high-frequency yang bising.
+- **Environment:** cracked desert highways dengan guardrails, abandoned gas stations, billboards, scrapyards, sandstone mesas, dust haze; arena MVP pertama = wasteland desert highway / scrapyard (§6.4).
+- **Lighting and post:** warm low sun, atmospheric haze/fog (murah di mobile), restrained bloom; tanpa tumpukan post-processing berat (§13.2).
+- **VFX:** dust plumes dari roda, sparks saat impact logam, black smoke dan fire pada kendaraan wrecked; pooled dan short-lived, impact feedback jelas dan danger ter-telegraph, tanpa particle yang memenuhi layar.
+- **UI tone:** stencil/grunge tapi tetap legible dan scalable (§11.1, §11.2).
+- **Mobile constraints:** stylized semi-realistic, texture atlas/trim sheet, hindari detail high-frequency yang merusak readability dan membebani memori (§12.2).
+- **IP guardrails:** gambar referensi mood hanya arah suasana; dilarang menyalin kendaraan, logo, nama, karakter, key art atau desain yang dapat dikenali dari game/film lain (Apocalypter, Mad Max, Vigilante 8, Twisted Metal); gambar pihak ketiga tidak di-commit — hanya tautan/provenance di moodboard (§1.3). Tidak ada imitasi branding atau map geometry game sumber.
 
 ### 12.2 Mobile asset budgets (initial per asset/tier, adjust from captures)
 
@@ -623,11 +725,53 @@ Use LOD1 approx 40–60% of LOD0, LOD2 15–30% where visible benefit; cull smal
 
 ### 12.3 Blender-to-Unity workflow
 
-Maintain licensed source files and exported runtime assets separately. Author meters, correct axes, applied scale, consistent pivots, separate wheel meshes, named attachment sockets (weapon, VFX, camera target), simple collider markers and LOD groups. Export FBX or verified glTF pipeline, import through validated presets. Use one meter = one Unity unit. Check model orientation/scale in graybox vehicle before generating variations. Do not rely on generated mesh topology for collision. Validate normals, UVs, material count, draw call cost and Android/iOS texture imports. Record provenance for each generated or purchased asset. Owner approval needed before buying packs or uploading proprietary data to third-party tools.
+Maintain licensed source files and exported runtime assets separately. Author meters, correct axes, applied scale, consistent pivots, separate wheel meshes, named attachment sockets (weapon, VFX, camera target), simple collider markers and LOD groups. Export FBX or verified glTF pipeline, import through validated presets. Use one meter = one Unity unit. Check model orientation/scale in graybox vehicle before generating variations. Do not rely on generated mesh topology for collision. Validate normals, UVs, material count, draw call cost and Android/iOS texture imports. Record provenance for each generated or purchased asset. Owner approval needed before buying packs or uploading proprietary data to third-party tools. Vehicle models go through the repeatable pipeline in §12.3.1 (authoring contract → Blender prep/export → Unity importer), so adopting a new car needs no code change.
+
+### 12.3.1 Vehicle model import pipeline
+
+Spec only (M1.09); belum ada tool yang di-commit. Tujuan: setiap model kendaraan Blender baru bisa diadopsi tanpa ubah kode — satu alur `.blend` → kendaraan yang bisa dikendarai di scene. Alur ini menggantikan kerja ad hoc M1.04 (konversi `.blend` owner oleh skrip Blender sekali pakai di luar repo, lalu mount point, wheel radius, ride height, fender line dan collider di-hard-code di scene builder). Semua angka di bawah target/ilustrasi, belum diukur.
+
+**Kontrak authoring Blender** — dokumen `docs/design/vehicle-model-contract.md` (ditulis nanti), dicek otomatis oleh tool:
+
+- Meter, satu meter = satu Unity unit; transform di-apply sebelum export (scale 1, rotasi 0). Axis mengikuti exporter (+Y up; forward -Z di FBX Unity, +Z di glTF) dan arah hadap konsisten antar model.
+- Origin body di titik tengah tanah antara kedua axle (bukan di tengah bodi atau di lampu), supaya offset import sama untuk semua mobil.
+- Nama objek tetap: `Body`, `Wheel_FL/FR/RL/RR` (origin di pusat hub), opsional `Socket_Weapon_*`, `Socket_VFX_*`, `Socket_CameraTarget`, `Collider_*` (box sederhana per bagian), `LOD1`/`LOD2`. Nama lain = violation, bukan auto-rename diam-diam.
+- Slot material kanonik: `CarPaint`, `Chrome`, `DarkMetal`, `Rubber`, `Glass`, `RearLights`. Material URP di-assign importer, bukan disimpan di FBX.
+- Budget tri dan jumlah material per §12.2 (hero 12–25k, other 8–18k; LOD1/2 mengikuti §12.2).
+- Stance desain dipertahankan: **jangan** menaikkan body relatif terhadap roda untuk membuat ruang suspensi. Travel suspensi milik profile (§8.7); ruang kompresi visual ditentukan wheel arch di model. Menggeser body hanya kalau stance di desain memang salah, dan itu perubahan desain — dilaporkan, bukan diperbaiki silent.
+- Provenance (sumber, lisensi, modifikasi) dicatat di `ThirdPartyNotices.md` sebelum import (§1.3).
+
+**Tool Blender di repo** — `Tools/Blender/prepare_vehicle.py`, headless:
+
+```bash
+blender -b car.blend -P Tools/Blender/prepare_vehicle.py -- --out Assets/_Game/Art/Vehicles/V04
+```
+
+- Validasi kontrak dulu: nama objek, origin, applied transform, slot material, tri count. Pelanggaran → laporan + exit non-zero; tool tidak memperbaiki hal yang mengubah desain (stance, proporsi, arch).
+- Perbaikan otomatis hanya yang tidak mengubah desain: hapus objek referensi (reference plane, camera, lampu bantu), apply mirror modifier, buang subdivision/subsurf, decimate ke budget tri (rasio dilaporkan), normalisasi 4 roda (radius sama, align ke hub, skala seragam), remap material ke slot kanonik, scale ke wheelbase target (opsional, lewat argumen).
+- Output: `*.fbx`, sidecar `*.vehicle.json` (wheel centres, radius, wheelbase, track, body bounds, arch heights, socket transforms, tri/material count), dan preview render untuk cek visual.
+
+**Importer Unity** — `AssetPostprocessor` + window Editor *Vehicle Import* (`Assets/_Game/Editor/ContentTools`):
+
+- Baca FBX + sidecar; terapkan preset import; assign material URP kanonik ke slot kanonik; build prefab kendaraan (visual body + 4 wheel visual, socket, collider sederhana dari `Collider_*` atau bounds, LOD group kalau ada).
+- Derivasi dari sidecar, tanpa hard-code per model di scene builder: mount point roda, wheel radius, rest ride height, fender/arch clamp, posisi socket senjata/VFX/camera target, ukuran collider.
+- Buat/link asset `VehicleDefinition` (§7.3) dan `VehicleHandlingProfile` (§8.7). Preset per archetype (§6.2) dipakai sebagai titik awal (copy preset → tweak), bukan nilai per model yang ditulis di script.
+- Re-import idempoten: GUID prefab/material dipertahankan, nilai profile yang sudah dituning tidak ditimpa; konflik dilaporkan.
+- Validator §7.3 diperluas untuk kendaraan: sidecar ada dan cocok dengan prefab, wheel count 4, radius > 0, socket wajib ada, budget tri. Bisa dipanggil manual dan CI.
+
+**Tuning handling dan speed** — semua angka kendaraan hidup di `VehicleHandlingProfile`, tidak ada nilai tuning di MonoBehaviour atau scene: mass/inertia, COM, top speed, engine/accel curve, brake, steering, grip front/rear, drift, suspension, anti-roll, air control, landing (§8.7). Alurnya: pilih preset archetype → live tune di Play Mode (Editor, save back ke asset) → verifikasi di perangkat dengan panel dev-only (prototipe M1.04 r7, di balik development flag, di-strip dari build release) → nilai yang disetujui owner dicatat sebagai default profile. Panel bisa export nilai (log/JSON) supaya angka dari perangkat bisa di-lock ke asset tanpa salah ketik.
+
+**Acceptance (M1.09):**
+
+- Dua model `.blend` berbeda masuk lewat alur yang sama tanpa ubah kode; dokumen alur satu halaman di `docs/design/` diikuti apa adanya.
+- Target waktu: `.blend` → kendaraan bisa dikendarai di scene ~15 menit atau kurang (target alur, bukan jaminan terukur).
+- Scenario suite handling (§8.5/§8.6) lulus untuk setiap kendaraan hasil import.
+- Cek visual: roda di dalam arch pada kompresi penuh dan rebound, ride height terhadap desain ±2 cm, tidak ada roda menembus bodi.
+- Validator kendaraan lulus di CI/editor; provenance tercatat sebelum import.
 
 ### 12.4 Audio
 
-AudioMixer groups Music, Engine, Combat, World, UI. Engine loop pitch/load changes from normalized speed/throttle; skid feedback from lateral slip. Spatialized impacts and weapon cues, distinct target lock and low health sounds. Use pooled sources and voice limits; prioritize local player and nearby threats. Compress longer music, stream only when beneficial; short frequently used effects import based on memory profiling. Pause/resume handles audio focus; persist volume controls. Use original or licensed audio only. Haptics optional, short, configurable and never required for play.
+Audio mood: gritty salvaged engines, metal clanks/scrapes, wind and desert ambience. AudioMixer groups Music, Engine, Combat, World, UI. Engine loop pitch/load changes from normalized speed/throttle; skid feedback from lateral slip. Spatialized impacts and weapon cues, distinct target lock and low health sounds. Use pooled sources and voice limits; prioritize local player and nearby threats. Compress longer music, stream only when beneficial; short frequently used effects import based on memory profiling. Pause/resume handles audio focus; persist volume controls. Use original or licensed audio only. Haptics optional, short, configurable and never required for play; dynamic impact haptics in §11.5.
 
 ## 13. Mobile performance engineering
 
@@ -826,20 +970,26 @@ This is an ordered execution plan, not an elapsed-time promise. One agent task s
 | M1.03 | Graybox arena + camera | M1.01 | no major clipping, Android/iOS screenshots |
 | M1.04 | WheelCollider vs raycast suspension spike | M1.02–03 | comparative capture + ADR |
 | M1.05 | Final vehicle motor, grip, jump, drift, recovery | M1.04 | handling scenario tests + owner playtest |
+| M1.06 | Terapkan komposisi referensi §1.4 ke tuning handling & combat; catat di `docs/design/` | M1.05, M2.02 | catatan tuning + konfirmasi owner |
+| M1.07 | Airborne/landing feel pass (§8.6) | M1.05 | landing scenario PlayMode tests + device capture + owner playtest |
+| M1.08 | VehicleHandlingProfile data-driven tuning + per-vehicle presets (§8.7) | M1.05 | profile validation tests, scenario suite per profile, metrics table, owner playtest |
+| M1.09 | Blender vehicle import pipeline: authoring contract, Blender prep/export script + sidecar, Unity importer → prefab + VehicleDefinition/HandlingProfile (§12.3.1) | M1.08 | 2 different `.blend` cars imported via the flow without code changes; validator + scenario suite pass per car; ride height vs design ±2 cm; doc + owner check |
 | M2.01 | Health, damage resolver, match clock, inventory | M1 | damage/cooldown tests |
 | M2.02 | Basic fire, targeting and impact feedback | M2.01 | touch combat on physical device; damage stage transitions verified |
 | M2.03 | Pooled projectile and pickup spawn lifecycle | M2.02 | ammo/pool/reuse tests |
 | M2.04 | Death, respawn, score and match end | M2.03 | repeatable full deathmatch |
+| M2.05 | Dynamic impact haptics: severity-scaled events, iOS + Android adapters, settings toggle/intensity | M1.05, M2.02 | severity/threshold/cooldown/coalescing EditMode tests with fake adapter + physical iOS/Android feel check + owner approval |
 | M3.01 | Waypoint editor, graph/path solver | M1 | route and blocked edge tests |
 | M3.02 | Bot steering/perception/recovery | M3.01 | bot navigation video, stuck metrics |
 | M3.03 | Utility AI attack/evasion/pickup | M2, M3.02 | 10 scenario matches, no softlock |
+| M4.00 | Art bible: rustic post-apocalyptic style guide + moodboard (links only), palette, material/trim sheet rules, vehicle silhouette sheet (§12.1) | — | `docs/design/art-bible.md` + owner approval; no third-party images committed |
 | M4.01 | Original arena layout, 4 spawn points + pickups | M3 | encounter density playtest |
 | M4.02 | Breakable props + authored structure event | M4.01 | graph update + debris cap tests |
-| M4.03 | Three original vehicles and abilities | M2, M4.01 | valid configs, selection, balance pass |
+| M4.03 | Three original vehicles and abilities | M2, M1.09, M4.00, M4.01 | valid configs, selection, balance pass; three vehicles use distinct §8.7 handling profiles and are imported via §12.3.1 |
 | M4.04 | Remaining weapon types and HUD feedback | M2, M4.03 | six types usable, ammo/cooldown and pickup placement tests |
 | M5.01 | Main menu, garage, pause, results, tutorial | M4 | full touch-only flow |
 | M5.02 | Versioned save/settings/unlocks | M5.01 | migration/corruption/offline tests |
-| M5.03 | Art/audio polish, LOD, safe area, accessibility | M4–5 | Android/iOS screenshots and UX check |
+| M5.03 | Art/audio polish, LOD, safe area, accessibility | M4–5, M4.00 | Android/iOS screenshots and UX check |
 | M6.01 | Profiling and optimization pass | M5 | device matrix and 20-min runs |
 | M6.02 | Lifecycle and device regression | M6.01 | QA matrix complete |
 | M6.03 | Release AAB and iOS archive pipeline, native/plugin and privacy validation | M6.02 | signed candidates for both stores after owner approval |

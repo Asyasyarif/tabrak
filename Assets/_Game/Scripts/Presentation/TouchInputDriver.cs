@@ -18,6 +18,22 @@ namespace RoadCombat.Presentation
 
         public void Release(TouchControl control, int pointerId) => state.Release(control, pointerId);
 
+        public void SetStick(int pointerId, float steer, float throttle, float brake) => state.SetStick(pointerId, steer, throttle, brake);
+
+        public void ReleaseStick(int pointerId) => state.ReleaseStick(pointerId);
+
+        public void SetSteerStick(int pointerId, float steer) => state.SetSteerStick(pointerId, steer);
+
+        public void ReleaseSteerStick(int pointerId) => state.ReleaseSteerStick(pointerId);
+
+        public float Steer => state.Steer;
+
+        public float StickThrottle => state.StickThrottle;
+
+        public float StickBrake => state.StickBrake;
+
+        public bool IsSteerStickActive => state.IsSteerStickActive;
+
         public void CancelAllInput() => state.CancelAll();
 
         public VehicleInputFrame Sample() => state.Compose(autoAccelerate);

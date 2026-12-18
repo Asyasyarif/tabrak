@@ -4,6 +4,7 @@
     "references": [
         "RoadCombat.Core",
         "RoadCombat.Gameplay",
+        "RoadCombat.Combat",
         "RoadCombat.Presentation",
         "RoadCombat.Vehicles",
         "UnityEngine.UI",
